@@ -1,5 +1,37 @@
 [
  {
+  "person": "Matt Frye",
+  "role": "CEO",
+  "company": "HCA Florida West Marion Hospital",
+  "movement": "Appointment",
+  "role_group": "CEO",
+  "sector": "Healthcare",
+  "region": "Global",
+  "date": "2026-12-09",
+  "headline": "HCA Florida West Marion Hospital names Matt Frye as CEO",
+  "publisher": "352Today.com",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTjEtU19xdGM3VW5jcE51bmh3MzdjNmk5b0M4OV9wQWZ1ZkRSb1pRTXphNGd4MVhmbE1XTGRJWjhxZ0wtcTlQN3dsT1JuMTVJWTdBdUtIUVRSUlBpaHhRX3JiREUxdXFaOGNJUDNSbEppTElQLTNTV3hlazNCdWc5NlFkODlMRlVETVJOSmZ3Uzk2Q2s?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Kaleeswaran Arunachalam",
+  "role": "CFO",
+  "company": "Diageo India",
+  "movement": "Appointment",
+  "role_group": "CFO",
+  "sector": "Corporate",
+  "region": "India",
+  "date": "2026-12-09",
+  "headline": "Diageo India names Crompton’s Kaleeswaran Arunachalam as CFO",
+  "publisher": "The Times of India",
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWXRwRlRmTG5ONHBMRmFSOHQ2T1dveF8wR0d5Tk1TYzI4clZTdWRUVXdtd3hkbXdidmlMNTRieXZmYjlyam8tZmw0bENVeklHUms1dUZ2dDF6VFgyUWRpRDFhOVU2eEN5aWhlY2NfbjF4VmdvUXFCYjN3dVRxNmNPRVRNdUdrbkhteUFaMEtKanRoNXRvS3BEX2V3TUNZcElscHNxY0tMbWVraHZjZ0FnSlIyOV9NcFR5UFRJRUY3X2M2TlYwSGc2T0RUeENuNkJZZmtKekxkQ3o3OUxtdEHSAeMBQVVfeXFMTmktcU55WGNvN1lwODRoQ3I5ZENLZjNPcnJobjZUNHNJTC0xelhvWHRtU1BSUG1na3RtN0s5MEFfMVZLVEc1ZS1WUjY3X3BaS1RxbzQ2MTM3Tng3elhVd2VEeHBCRGFFUnptLW9oUU5ibE5uMFFMM0habFpYbURTVGJnZ1BpMVFxTW5NZWlFV0dNQ19zRzctTkhhM1Q4S0gxTm5FVHpQUm5CdjZZR2Znc3RSSmRxenM5RGFyekpzNk5zdUVlZ2dYem5tcGRkdHNJYmo0R0pRR1RLeXBmMDc5dUxQQms?oc=5",
+  "moved_from": "Crompton Greaves Consumer Electricals",
+  "moved_from_source": "cross-reference",
+  "also_reported_by": []
+ },
+ {
   "person": "Abigail Jenkins",
   "role": "Chief Commercial Officer",
   "company": "Adneuris Therapeutics",
@@ -357,7 +389,8 @@
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": [
-   "citybiz"
+   "citybiz",
+   "Dentistry Today"
   ]
  },
  {
@@ -557,18 +590,20 @@
  {
   "person": "Suman Hegde",
   "role": "CFO",
-  "company": "Godrej Consumer",
+  "company": "Godrej Consumer Products",
   "movement": "Appointment",
   "role_group": "CFO",
-  "sector": "Corporate",
+  "sector": "Healthcare",
   "region": "India",
   "date": "2026-12-08",
-  "headline": "Godrej Consumer Appoints Suman Hegde as New CFO",
-  "publisher": "Rediff MoneyWiz",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdU9CQnhBZmRfUjNPM1duUTg2T0duUFlWaWFVb2xPcjFjbVhUYXVJazRUelNjT3JzRDRyUUJWeUxPY19ZZHEyRFNtM1ZUbnotNFRTWXhCNmpwNTd1bW1nT3RZRzdWUVJCTTlUcDJ3cnhSQXNNYzRVM09SRTVwTTZDc3lQVHdzUmtGSkMzV3lSWElyZG5SQ2VXTXVsLUhpQXd10gGmAUFVX3lxTFBicURiZ01ZR2NwUG93cXJVZnltTVNSR3pZWHNZR0swVmZreTJ1Z1RIV3NRbWo2RDZCQnZZQ05ORUFYWlY2MmFiZ3h1dW9yc2hUOV85SUtCeE0xU1M4Q3pPZmNheE1aOG8tZEZwaHRQeEtsODRsemptMDBiVUlpaFMtQjdMT1pDeVNYdnhNRGRsWlJTbDBKRF9ZNmduck80QmJtMWlNWFE?oc=5",
+  "headline": "Godrej Consumer Products appoints Suman Hegde as CFO, Ashwin Moorthy resigns from senior position",
+  "publisher": "Business Upturn",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaEpPVGdldmxLRXZKalpXWHVlejhvQzl6V04yMHdBRVlrTjdhTXd5blM5dWZ1M2RSNzQ4OW5kTGdTNGQ4bEtZckJ0MVlPU0NwRVgzYl9EdGU4TUs4Q1JwbVJFV2stR3FzdGFjZ3gzQmZTeGNxRjQ2dXRxbkZKZ0oxX180THhqTFBPbXBaT08zWmYwSnF6WEZoaU83b3Z6OFR6MGpNVXZTS2FNX19rbnVZT1RRZUZqWjMzaWs4TERKazhGSV9oWUJIeE9jcW85dw?oc=5",
   "moved_from": "",
   "moved_from_source": "",
-  "also_reported_by": []
+  "also_reported_by": [
+   "Rediff MoneyWiz"
+  ]
  },
  {
   "person": "Aruna Pidikiti",
@@ -582,6 +617,134 @@
   "headline": "Tata Teleservices TTML Appoints Mrs Aruna Pidikiti as CTO",
   "publisher": "Kalkine India",
   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQWh0NDd4cHA1dGZDdGNON3kxQ1NyMnlWLWZlSS1scndWTlZ4V2xNaEZUc2pqV2Q4VUNWaGNMVGpCLU5RN2w0c0dkRy0wQnZzMldsZ1J2QXFUX1JKZzFBTFEzd3RlOW5sWGpQdHV3cFRCY3hiX016a1hiU1huNE9OcUR3TUpqdk9wNGQ5Q0NpRF8td1BsRkRIXzliX0RkdUNUd04wSFNPUmNZS1VuRVFyYQ?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Piet Sanders",
+  "role": "CEO",
+  "company": "What’s Cooking?",
+  "movement": "Resignation",
+  "role_group": "CEO",
+  "sector": "BFSI",
+  "region": "Global",
+  "date": "2026-12-08",
+  "headline": "What’s Cooking? CEO Piet Sanders steps down",
+  "publisher": "Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ1hYUjNiaFZEREtvWHZqU3ZjZFZjazRhaDNHSUNkd1Z5ZjhfNTZOdFZOX09aSmE2YlVpT3lkUEZIYUZOZGhrRkZqVkw5S0Y4Y2xNcUZKYjBkcGx4ZHU3NU5KbzJkY3JGNkw4akdJQXgxT0QxTENhM0VHX1IxcGNMMTJJTmluTVBXQ3NOeHR4cTFjdkJ0RUt2dUtyRQ?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Park Sang-yong",
+  "role": "President",
+  "company": "",
+  "movement": "Promotion",
+  "role_group": "President",
+  "sector": "Pharma",
+  "region": "Global",
+  "date": "2026-12-08",
+  "headline": "Kolmar Korea stock: Park Sang-yong promoted to president",
+  "publisher": "ad-hoc-news.de",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRGxEdndKRzhTOXcxZzdVTjdDQ2RBRFlaY2JwUFQzTThxTlktekpVWVBNOFRjTzBJMUMweEN0VllIc3F4ZjNYaWpydXN0c2dicDFoMHRtNC1hS3EzQUZ3WkRqOFhYekFVQ1NuUERSZldENUFmYlFKTDVzeVZYREc4TzVMci1MNzNlT2hrNXcxSW5lbk85QU5Jd0ZRSzZwNE45WTN5VFM1RDl0UER5OER1RUVEcGc?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Chelsey Walls",
+  "role": "Interim Director",
+  "company": "Penn State Chaiken Center",
+  "movement": "Appointment",
+  "role_group": "Board & Directors",
+  "sector": "Education",
+  "region": "Global",
+  "date": "2026-12-08",
+  "headline": "Chelsey Walls named interim director of Penn State Chaiken Center",
+  "publisher": "The Pennsylvania State University",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMzJjdlB3bUZjeUJGeXdUUTR6MGtaMnoxVUlmTWZLLWprdHY0aWJGQUlwaWdzSDhOYktXal90SjNFbkpqdjdHUlpVdXZLRC1Tb1Y2eEVXQ09MRC1zazJvdkNaWXhkdnNYS2xBR0ZYTDJKQ3JpSTZrYmNZbl83OUFYLVZibGFvQXNLeGVfdmhHdGlNcmllZkpwTmMwQnFUYVh4cFJFU21reEhwVUJ2?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Ben Wilson",
+  "role": "CEO",
+  "company": "Zenobē",
+  "movement": "Appointment",
+  "role_group": "CEO",
+  "sector": "Education",
+  "region": "Global",
+  "date": "2026-12-08",
+  "headline": "Zenobē appoints Ben Wilson as CEO to lead next phase of international expansion",
+  "publisher": "School Transportation News",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSXphbGZpOVEwemFXbWJURHJydzhCTmVwNWdMUHBEdVRNclZDek0xaGlpZk9HXzc1WHQ4Sk44TGt6YUY3NTFETTJvZDlVYmlLTDd4X3Y3RkVqanRyRkpZYlk3cGN4VVgxdmpnY3dueGR0QTBGMERpWUdTUXN5bnYzX1p5RmVYc3lRbWNNOTRjbWxFSXJtbTB5cUFZYlFUeVZhNkZVZ3hkc3NoS0JVZ29leWExcE1zY1F0MEQzYw?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Craig Carra",
+  "role": "MD",
+  "company": "Maximus Partners",
+  "movement": "Appointment",
+  "role_group": "MD",
+  "sector": "Education",
+  "region": "Global",
+  "date": "2026-12-08",
+  "headline": "Maximus Partners Appoints Craig Carra as Managing Director in CFO Advisory Practice",
+  "publisher": "citybiz",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa1V2QmpZLWFGYWZQR2o3Y01uV3BnT25mUXY4NWNZVnVhNkQ0c2J6YTRSZmtoRXVBWC1UMUZRMkxtUkpodUQ3eFphYk1YSEwyZ2RzUUdaQS1IQXdtOGdvWTV6c1ZXMV9YMVVLNE5lYlRFemFjUUhNU2ktNFNxNlZBUDRvb0lvTFV1ZXRyREdRRjRnTi1qVXExVWYwcEEwX3ZTaWdCekRqdTYwbko4TTQzSU9oaUFaVmJCeXRwek1MZw?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Reid Grandle",
+  "role": "CFO",
+  "company": "Dave & Buster",
+  "movement": "Appointment",
+  "role_group": "CFO",
+  "sector": "BFSI",
+  "region": "Global",
+  "date": "2026-12-08",
+  "headline": "Dave & Buster's Names Reid Grandle Chief Financial Officer",
+  "publisher": "Wisevoter",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lNmZ0bjRYcU9KT1dnYVRFdG85RWhpdG9HQk13TXFJMVB5T0JMRmxfQ3JlMU9HalYyNzd6Yy1ObXItbFVHOXRDTkQ5VnpydDBuSjJoZGVmUG41aHB0RFZ5Zk50dkF3Q3IzTzVxSDFZUkRsdGg0Wl9EQmszcDI?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "George Gervais",
+  "role": "President & CEO",
+  "company": "HospitalityMaine",
+  "movement": "Appointment",
+  "role_group": "CEO",
+  "sector": "Education",
+  "region": "Global",
+  "date": "2026-12-08",
+  "headline": "HospitalityMaine Names George Gervais President and CEO",
+  "publisher": "Wisevoter",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZndKNi1xOS1kYm9zcEh1bzB1YkpCaFRmUXdsUllwTXNpZlVzQUJRWWNQa1F2dk9aMHA5VnVDVkw1LWJZR1NiRWdwMnZtV3JBVERSSi1MNEpfM3RGQzhZVkRrY3hVQlYzS013YlZXY044Zk1qLTkwTnRGLVgxWWxVbDA4NVlKTjRaT0NfNUVUbmh6RkZnZjRsV1RVWTA?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Rajni Tanwar",
+  "role": "MD",
+  "company": "Shri Niwas Leasing",
+  "movement": "Resignation",
+  "role_group": "MD",
+  "sector": "Healthcare",
+  "region": "India",
+  "date": "2026-12-08",
+  "headline": "Shri Niwas Leasing MD Rajni Tanwar resigns effective Dec 8, 2026",
+  "publisher": "scanx.trade",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdndlaXRaekktMksxNFcwUFpVSmQ5YkY4dzRLcXd2Q2drLVRtSjlrd1p4akRWa1F5UWxfV1BOc0h0a1lING5FcGtPd1FqREhTai1zQXRQU0lmUVhoU3BwUDNES1hoUnVwZ1lrWHVmTjNCNGZ0cW9ZS2tsZWNxa3JPWklkeVp3c2Q3ZXFaODVzdnlFUWJwYnVPUnhWenJBUGNkZ0RMaU1mRnFpTmpJSFFMY0cxSmlFU0lUallnbA?oc=5",
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": []
@@ -644,15 +807,16 @@
   "company": "Air India",
   "movement": "Appointment",
   "role_group": "CFO",
-  "sector": "Corporate",
+  "sector": "BFSI",
   "region": "India",
   "date": "2026-12-07",
-  "headline": "Air India appoints former SIA executive B Kunduvara as Group CFO",
-  "publisher": "Inshorts",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWUUtOFh0STFScEk1WUF5aFZNVS0xOFUzXzg2SjRmeDUxZVBYbEdkdHA0RThxQ3gzNjNJYWxVanNvaWE3YVhMWHdLRjJoYlJZZVQ3VXFXeEYxckE5d1JiTVh1RFMtNjA3S1pZUFBVUmstcEZ2WDhYdGxoc25GeXlSeHVzcGplSktsdWxmVFRoRTdKVzZrdVVuZDAzVU44RlpIdnd2RU43ZWhUdGs?oc=5",
+  "headline": "Air India Reshapes Financial Leadership, Appoints Balagopal Kunduvara As Group CFO",
+  "publisher": "Free Press Journal",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQVVmVmtIUHJlV0Zsc3FJNmZNR2JaWk92ek95LU8yWHJjS3JUTU5zbHREUHliYkFVblVvZzhqdzhENmE0eHR2ODRreTVtQ01tV050TEYxR2phMVBOR29MQ2hkbVpPRHoydlVzU3d5U3BNNjd4bVFIYVJfdzlWY01QRzBvTXNuS3NDR0Q0MTc2aFBScXc1d0E1cm53WHNuSG12RVZJSGI0UWszUHEyR0wyZmlqNWlycHl1VVB4SWw1Z9IBxAFBVV95cUxORWloUW1CbVd1S2JodFlYaUhIekhPUzdaT1Jubkh2VE5pYnJoOTcxeWZxUWVIU1NVVXVUQ3RhYWNYYXRZWEdsZGVmU3p4ejJ4b0d6MWtieFE3QXJQV2Vjbm0wczVWMHBVVUk2X2lEb3dzM3h4YWxOcEFld2ZITWtjM1ZCdWRvSng0LWo4WFZadTY0eVRMQnh3ekN0NW1EQ0ExSUpUdWlrWXg1RkxOUVJ6NDl0eGlzQUo2Q0Z3cVpvaUJSVC1o?oc=5",
   "moved_from": "SIA",
   "moved_from_source": "headline",
   "also_reported_by": [
+   "Inshorts",
    "thesamaja.com",
    "Financial Express",
    "Business Standard",
@@ -968,12 +1132,13 @@
   "sector": "Corporate",
   "region": "India",
   "date": "2026-12-07",
-  "headline": "Razane Jamaleddine named CFO of P&G Hygiene and Health Care",
-  "publisher": "Adgully",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQjBZSGVGYlR5NDdKdWFvVEdhZURORWdiTWt6ZHEwblZuX2x6UkdYSHhRQ1RDX3VZaGlSXzVtNWpGd3pZZ2R3d1JwcjdXNlpLVXc0Vld5QU1jUEpLa3JNVFZYWFdLSC1kVm5XaGlrV2RLRVZOQ19XWF9IQ0tOTE9EVUFWcDAyUndLS3pIMFFVdU9HUlZwWVJHSQ?oc=5",
+  "headline": "P&G Hygiene Names Razane Jamaleddine CFO, Srividya Srinivasan Moves To Greater China",
+  "publisher": "Free Press Journal",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZkkzZExDMmFxN21faS02cXd5dmhyWHMzMzFPVEhpTmRJYnNOUEJleHp2cTFudlNIMlJWR0NfNmhVNmRlN3d1a0RFYVVkeUNEVTFiZlVnT0Z0MnpZbWJQc1ZoNU14VzJoRzIyTnBrMm8zYWhqY3VrWC1MVUtocDh5NUF2ZURtZlVwbWdHYS1rMXVyUzhvaU9fNlNmRzJGWlZnX2J2Z3BHeVJFSXhpX3BqbGR3aVByTzRrU0pkdWNuU1bSAcYBQVVfeXFMUHY4SFd1OHBhMjE4ZnRJMHYxQTR4d1BISEQ3M05IM2FJZTRXYWd1S3NHNzVRTXU1aDZMNmZUczhBYmE1VE9CRjZwN3JROVY4NTczemo1QXhvZkYzVXJIS2dzSEZmS0RaemMtWEJQVUJaYnA5Z01RWUJaazNpREVOTFc5SlVYNVVvdld4b0FxZVN1dndsN0VpSzBiRkhwUlFBbkYyc3U5b3hhMUNDZFZlUWs3SWhYLUVYTV9DYTFGTzN1UW9vNzBR?oc=5",
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": [
+   "Adgully",
    "ET Retail",
    "Business Standard"
   ]
@@ -1749,6 +1914,22 @@
   "also_reported_by": []
  },
  {
+  "person": "Jitoko Tikolevu",
+  "role": "Chairman",
+  "company": "FNPF Board",
+  "movement": "Appointment",
+  "role_group": "Chairman",
+  "sector": "Education",
+  "region": "Global",
+  "date": "2026-12-07",
+  "headline": "Jitoko Tikolevu appointed new FNPF Board Chairman",
+  "publisher": "Fijivillage",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYlctOElUbHJNR2lnXzFlNFNyU0JEblhjNWlfTlpoSHh5MlUwOGtOQ0F2OVNrc0J3MF9fWHd4akJIWlgtcVQzWEY5UW5EZ09IQTNCLUM5WjJfaWNUUDVZZUVMWEhMZzdYcnd3RnhDLUJNR0J4QjRUX1gyWktKUENSckdCcjZ5SEpocFI5TGt4djlnYVRj?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
   "person": "Suman S. Hegde",
   "role": "CFO",
   "company": "Jubilant FoodWorks",
@@ -1951,6 +2132,38 @@
   "also_reported_by": [
    "The Business Standard"
   ]
+ },
+ {
+  "person": "Anil Kishore",
+  "role": "CRO",
+  "company": "SBI",
+  "movement": "Appointment",
+  "role_group": "Other C-suite",
+  "sector": "BFSI",
+  "region": "India",
+  "date": "2026-12-06",
+  "headline": "Anil Kishore appointed as SBI’s Chief Risk Officer",
+  "publisher": "Elets BFSI",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxON1NLMktNMEw3SlFjZUUxcTQ4cEExNU43dkZhaHpicVB5am1mOG1pOGpkcmhpa0QzejJncFNVMjRpclRmS0xIUUVaZ2lvZjRYcXQ2WW5za2hlNEowLURaNUlBSDlpQzF4dDVVY1MzUktpcmpOVjNFN2E1b0x0Z3lDMkpSdE9Qdw?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Tarique Afzal",
+  "role": "MD",
+  "company": "AB Bank",
+  "movement": "Resignation",
+  "role_group": "MD",
+  "sector": "BFSI",
+  "region": "Global",
+  "date": "2026-12-06",
+  "headline": "AB Bank MD Tarique Afzal resigns",
+  "publisher": "The Daily Star",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWmotdUJtampsRy1tTkw4SUlvUGRKc244dHJoTk54N2hIRVNXWVd3Um1UMmZqTkpEa09ud2RZWUYyY0txZEhMaXMyNGJpYnNtYnRILTVPUzBhOFZzZWhEN1l4S3NiNjRKMW96N1c4elFSQnpDRjhyZDRkMnpCTkE1Ulo5NDE2ZlcxZWNF?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
  },
  {
   "person": "June Chen",
@@ -3436,6 +3649,28 @@
   "also_reported_by": []
  },
  {
+  "person": "Kaleeswaran Arunachalam",
+  "role": "CFO",
+  "company": "Crompton Greaves Consumer Electricals",
+  "movement": "Resignation",
+  "role_group": "CFO",
+  "sector": "BFSI",
+  "region": "India",
+  "date": "2026-12-03",
+  "headline": "Crompton Greaves shares fall 8% after CFO Kaleeswaran Arunachalam resigns",
+  "publisher": "Business Standard",
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaDFSZWpadFI0WXV4TUZrOUZRdWFlTzFwREpKNnQ1dmZYQU5Ha01JVlh5QWh3N09qVUh3QzNzUWNpUkZsT0IxZDJ3S1UxanVxMzk2Q1BHRE5aZU9Gb3NwNWFfNndqX05hTHpIbjBEOFc0R3FBQUMzakZ6SWtzQnk2VTY0NTBERUxZbm9FVHc1WUxlX2dzY29wSThGWjJVVDA5MWFvUFNZdEdNVC1FQUk1cmp3TmlpUlZraEVkU2JyeV9BMmxRcHI4ZXJzZmpZVV9RNEJzU3ln0gHbAUFVX3lxTE1ZMGdCWGs2VlhiajJOd1dSc0NLX1BEeHVKNWJfTlZLWEh5QVpxd0JRNDZkNlEtMU1CSndGeldCWk9CenM1azloZnA3bDlDZVYwVUZ4M0NtdGFXMnNZR1dZbTM1dGt5ekJSUlV1aDlpdDFRcXFjaEZfb2w4LTlQOFNBZzl2Zk5id3ZkYmZaSzAtM1c0TWlnczFoVGxmS1dWQlQ2eW94Qzd4NmVYYnkzZ0xJTDBBQlBuWVFMTndlekFkWWowcmFEaHZqSkxlQl9PTUlIRzZMdFM2MWs5OA?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": [
+   "Trade Brains",
+   "The Economic Times",
+   "Upstox",
+   "NDTV Profit",
+   "ETCFO.com"
+  ]
+ },
+ {
   "person": "Kgalema Motlanthe",
   "role": "Chancellor",
   "company": "University of the Western Cape",
@@ -3640,28 +3875,6 @@
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": []
- },
- {
-  "person": "Kaleeswaran Arunachalam",
-  "role": "CFO",
-  "company": "Crompton Greaves Consumer Electricals",
-  "movement": "Resignation",
-  "role_group": "CFO",
-  "sector": "BFSI",
-  "region": "India",
-  "date": "2026-12-03",
-  "headline": "Crompton Greaves shares fall 8% after CFO Kaleeswaran Arunachalam resigns",
-  "publisher": "Business Standard",
-  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaDFSZWpadFI0WXV4TUZrOUZRdWFlTzFwREpKNnQ1dmZYQU5Ha01JVlh5QWh3N09qVUh3QzNzUWNpUkZsT0IxZDJ3S1UxanVxMzk2Q1BHRE5aZU9Gb3NwNWFfNndqX05hTHpIbjBEOFc0R3FBQUMzakZ6SWtzQnk2VTY0NTBERUxZbm9FVHc1WUxlX2dzY29wSThGWjJVVDA5MWFvUFNZdEdNVC1FQUk1cmp3TmlpUlZraEVkU2JyeV9BMmxRcHI4ZXJzZmpZVV9RNEJzU3ln0gHbAUFVX3lxTE1ZMGdCWGs2VlhiajJOd1dSc0NLX1BEeHVKNWJfTlZLWEh5QVpxd0JRNDZkNlEtMU1CSndGeldCWk9CenM1azloZnA3bDlDZVYwVUZ4M0NtdGFXMnNZR1dZbTM1dGt5ekJSUlV1aDlpdDFRcXFjaEZfb2w4LTlQOFNBZzl2Zk5id3ZkYmZaSzAtM1c0TWlnczFoVGxmS1dWQlQ2eW94Qzd4NmVYYnkzZ0xJTDBBQlBuWVFMTndlekFkWWowcmFEaHZqSkxlQl9PTUlIRzZMdFM2MWs5OA?oc=5",
-  "moved_from": "",
-  "moved_from_source": "",
-  "also_reported_by": [
-   "Trade Brains",
-   "The Economic Times",
-   "Upstox",
-   "NDTV Profit",
-   "ETCFO.com"
-  ]
  },
  {
   "person": "Naren Ganjoo",
@@ -18286,7 +18499,8 @@
    "Rediff MoneyWiz",
    "InvestyWise",
    "BW Businessworld",
-   "People Matters - HR News"
+   "People Matters - HR News",
+   "https://hrtoday.in/"
   ]
  },
  {
@@ -20225,6 +20439,22 @@
   "headline": "Dr. Caron Daugherty named new State Fair Community College President",
   "publisher": "KMZU.com",
   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZGdHR1FQTl9rNDl5UEpOLXNHZVM3X25JR1ZqMXFGUWZ2dnVXRUpwVUpmUUR1aUw5NUdNclQ4V1ptcHdJSWRLaEo2N25SYUhsSmR1eEl4N1RnTU1nWkZuT256Mlc1R0sxUTB4cHQ3OHd4M21MN2lSejY0YWl1cWxtOFBqQ0U4Mi1lUXBJX1YwckN3T1pNcUo5Tkw0dVdiRlVlbWR1emVmNlFlaWViSTkzbmVqdlhQT3pNVHFLYXR4U09CRGdVa01GRG9hbW9NUU4xaFl2dVZLVFdJMlE?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Bipin Lokegaonkar",
+  "role": "CISO",
+  "company": "Alkem Laboratories",
+  "movement": "Appointment",
+  "role_group": "CISO",
+  "sector": "Pharma",
+  "region": "Global",
+  "date": "2026-11-04",
+  "headline": "Alkem Laboratories Appoints Bipin Lokegaonkar As CISO",
+  "publisher": "APAC Media",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRWNud2lIWW16Q0JaYWV0OFpCekV3ZVdUWHMtT1BGcWUtWHpjMm5VdHlXbUF6U0p2RGNMTU5qcTJERUo2TkFRLXR4a2NGQ01SWEtTTXI1QlZkWlc4dU5aelJYbU4tZnJwRlJQZS1ieThuT1lLN2NlZ0N6M1gtVFZLU3JUaVJVNDRzZWFLWUFpeVo3SFh6?oc=5",
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": []
@@ -46034,25 +46264,6 @@
   "also_reported_by": []
  },
  {
-  "person": "Kinjal Shah",
-  "role": "CTO",
-  "company": "CDSL- Central Depository Services India",
-  "movement": "Appointment",
-  "role_group": "CTO",
-  "sector": "Corporate",
-  "region": "India",
-  "date": "2026-09-25",
-  "headline": "Kinjal Shah Appointed Chief Technology Officer at CDSL- Central Depository Services India Ltd",
-  "publisher": "https://hrtoday.in/",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa2tGZ1hHOFg5aUNGbFhTS096dXFBTU12dldUanhWYzhDT25ONkNvSW4tY0YyR1pUUlF0dWhxSXdON3ZQb2NTcndwZkI1YUZiWkM4bVBrb2FLR0I5VUFPa0xIOXo0ZFpGdnEyV01aM2ZsRVhFLXBZQjBkLTM2c0syMHpvaHAyZ21aenZFdVBBcl9aQVUtdW1obkxaNEZrUzEybnBkZGZwd2Y4X1JqckUyb3Z3?oc=5",
-  "moved_from": "",
-  "moved_from_source": "",
-  "also_reported_by": [
-   "Veloxx media",
-   "Elets BFSI"
-  ]
- },
- {
   "person": "Geoffrey Cockerill",
   "role": "Interim CEO",
   "company": "Microba Life Sciences",
@@ -46878,6 +47089,26 @@
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": []
+ },
+ {
+  "person": "Kinjal Shah",
+  "role": "CTO",
+  "company": "CDSL- Central Depository Services India",
+  "movement": "Appointment",
+  "role_group": "CTO",
+  "sector": "Corporate",
+  "region": "India",
+  "date": "2026-09-24",
+  "headline": "Kinjal Shah Appointed Chief Technology Officer at CDSL- Central Depository Services India Ltd",
+  "publisher": "https://hrtoday.in/",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa2tGZ1hHOFg5aUNGbFhTS096dXFBTU12dldUanhWYzhDT25ONkNvSW4tY0YyR1pUUlF0dWhxSXdON3ZQb2NTcndwZkI1YUZiWkM4bVBrb2FLR0I5VUFPa0xIOXo0ZFpGdnEyV01aM2ZsRVhFLXBZQjBkLTM2c0syMHpvaHAyZ21aenZFdVBBcl9aQVUtdW1obkxaNEZrUzEybnBkZGZwd2Y4X1JqckUyb3Z3?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": [
+   "Veloxx media",
+   "Elets BFSI",
+   "CXO Digitalpulse"
+  ]
  },
  {
   "person": "Founder Amar Dixit",
@@ -72961,7 +73192,8 @@
    "Hindustan Times",
    "News18",
    "National Herald",
-   "Team-BHP"
+   "Team-BHP",
+   "Outlook Business"
   ]
  },
  {
