@@ -1,19 +1,37 @@
 [
  {
+  "person": "Miloni Shah",
+  "role": "Independent Director",
+  "company": "Toss The Coin",
+  "movement": "Appointment",
+  "role_group": "Board & Directors",
+  "sector": "Education",
+  "region": "India",
+  "date": "2026-12-12",
+  "headline": "Toss The Coin appoints Miloni Shah as Independent Director, accepts Gupta's exit",
+  "publisher": "scanx.trade",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQW80dE10d0pRV0w2Mm1WRHVzMGgyUEVkR050S19UMHVCMTltYTVHSGlmTWRQZGVXQmxMR0VWS2RlTUhRZVhrLTBSblU4WEVvZHJwWXpHYmpsTnBkbUo3RXYyQ1V3LVhYalpvLVN4dFVNMk44N3NqbEVORFlCYWZnVnVhd1hURmxGWDRuYkd5STQ2QnlyWFBrbTYzN3pZUVpoN0RGSUtyWjhKd0pHNWRnWGZTRDZlelpISG5SZFZZZ3JwUQ?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
   "person": "Michael Wesley",
   "role": "Vice Chancellor",
-  "company": "",
+  "company": "Deakin University",
   "movement": "Appointment",
   "role_group": "Academic Leadership",
   "sector": "Education",
   "region": "India",
   "date": "2026-12-11",
-  "headline": "India and Oceania connections in focus as Deakin University appoints Prof. Michael Wesley as new Vice-Chancellor",
-  "publisher": "The Australia Today",
-  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeVBNSXY3UEM2QjhLSzdoa0F1dXdtczRxb1dqSjJ1S24xN01acjlpSFdCa19RU01iSFc0SHR0RkZiMENvUkpTMmRmMmNHUjFRV2ZfVnQ0S1dkYm16UFlhVHhWVEU5ZHJlQi1obmV6dERnal8yX2poMEZudnFXZHJhRVhjQXE5ZHVTNllXVDBicGUwVGJqNEQ0TE9IRE1DRUpWSUVHQjN3SnZCTHczVUxOblBMLVg3c1QyampuTWtoMG95VDlkc3JxRzdyaVladHhNNDhGbUk3YTF5SGI5ZTdvYWJhdw?oc=5",
+  "headline": "Prof Michael Wesley appointed Vice-Chancellor of Deakin University",
+  "publisher": "Inside State Government",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYzlLSENTeVJkYklwbURNZDdJNTB0QjFsQzh5aFhjM3pQcXcwdExkWE5YdmlJUlY4Y1VBN2J6SWtaaDAxdDNTQV9sLUstbjVOR1BrRElMd0JUY3UwRnlPQjUwRzhlQ0VjRXlqVW9jd0ZrSHRBcTFyZW9ncl9sOG5vcG0tMU4xUXFtZF93MTJfTy1jTThrQUZhRjZPY2NOVEtGZXVPS3dDX09JOGxs?oc=5",
   "moved_from": "",
   "moved_from_source": "",
-  "also_reported_by": []
+  "also_reported_by": [
+   "The Australia Today"
+  ]
  },
  {
   "person": "Kristi Cammack Interim",
@@ -452,6 +470,104 @@
   "also_reported_by": []
  },
  {
+  "person": "Donald Gardner",
+  "role": "CFO",
+  "company": "Kewaunee Scientific",
+  "movement": "Resignation",
+  "role_group": "CFO",
+  "sector": "BFSI",
+  "region": "Global",
+  "date": "2026-12-11",
+  "headline": "Kewaunee Scientific CFO Donald Gardner resigns",
+  "publisher": "TradingView",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVU9SNU1PLTJ0QlM4LW44d3JQT3lTWU9udWM1NEk5Nk9QakI5M1Q2Sk94al84RzBZeng2ODdQamF3a3MtMHdlZFplS1BxZkFCYkFJVDA0ZjJMbHd2STdOeFVCZXMtWkJwMTJpYlQzLVlpenNPYkE2azEzM2VFOXliUTJhcFRMb1NoaWtMMHBlRWQ3MVZLMXlFMEdfNG1aNWZ0OHF5OFNvMlBIVGxUV2c?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Imran Andrabi",
+  "role": "CEO",
+  "company": "Froedtert ThedaCare",
+  "movement": "Resignation",
+  "role_group": "CEO",
+  "sector": "BFSI",
+  "region": "Global",
+  "date": "2026-12-11",
+  "headline": "Froedtert ThedaCare CEO Imran Andrabi Steps Down; Three Senior Leaders Take Over",
+  "publisher": "Wisevoter",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeFRPNEJlRllFLUZDSzltWnJESEJTZkw1SjNKLVRmR1BpRUQwVWV4UTZEY3g3eE9TQk56N3pvajNyZW9rNGxoNDZEczVIZFNybDdsSVc2ejFGLUQxU0E3QlBONmZGNUw4bFJNa3owTmtxRE1XZDU1aEhKRFI4SENuRHBBekh3Xy1HblpKNEVwTlM?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": [
+   "Modern Healthcare"
+  ]
+ },
+ {
+  "person": "Chris Fikry",
+  "role": "CEO",
+  "company": "Surescripts",
+  "movement": "Appointment",
+  "role_group": "CEO",
+  "sector": "Pharma",
+  "region": "Global",
+  "date": "2026-12-11",
+  "headline": "Surescripts Appoints Dr. Chris Fikry as Chief Executive Officer",
+  "publisher": "citybiz",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSHU3Z3JNSTVyS01fZHBIcHNmSGJ4YXFGY3lWaUVHREpXU2RnVjk0dUFVdnlqU0xESTZKME51UmVxSGFsMXdtbWtzdUZjd3pYYW43VlNqN296R2tHNHQ5WW40a0djT1lhZnFnTEZrMlE2M3VBbGxtSlJ6SUVaYUVDb3J2dEJIYlZEcEtMdk9MTll1Xzg0R1psME5MTl96bV96RTdB?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Painos Gweme",
+  "role": "Director General",
+  "company": "Zimbabwe",
+  "movement": "Appointment",
+  "role_group": "Board & Directors",
+  "sector": "Education",
+  "region": "Global",
+  "date": "2026-12-11",
+  "headline": "Zimbabwe Appoints Painos Gweme as Director General of ZINGSA",
+  "publisher": "Space in Africa",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeVR3TEZpTk15Rk5sQlgyT1ZlOG1ORGtwaWw1QTVkRU1fbWU4eEFBTnlodEtPYXhnQmJLblNhU0t0MVNtOUI0VFB6VU9NalZ6dHJEcUFOTkhBSjZtbDRxVmk3dGg4aDJrRi1GOUw4MHBpMmx1Q3lUWUZSR1pnWjNvdjNhOEdPSnE5S2FWS3o4aFhxYktWSTR0Q3VzcHpkR2c?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Derek Oye",
+  "role": "Executive Director",
+  "company": "Gardena Valley Japanese Cultural Institute",
+  "movement": "Appointment",
+  "role_group": "Board & Directors",
+  "sector": "Education",
+  "region": "Global",
+  "date": "2026-12-11",
+  "headline": "Derek Oye Named Executive Director of Gardena Valley Japanese Cultural Institute",
+  "publisher": "Wisevoter",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX1hlcTBoVGhDTDBYQk1kck51VnFXZVFmUXJ6ZWxsa3RQVHlOTzRCVmI0Z1pteER5V1dFV19wTGM4T3E5ZEVXTXFOWnpQWTdWSWJfVUhCRVdwUjVSOTR5eHAxR2xvOWFaSVprTDB4TFdhN3FYcXBRS1V0Tnl3SEtJQnVTT1kyNmtwcDZHMS1nckk?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Anna Brosche",
+  "role": "CFO",
+  "company": "City of Jacksonville",
+  "movement": "Resignation",
+  "role_group": "CFO",
+  "sector": "Healthcare",
+  "region": "Global",
+  "date": "2026-12-11",
+  "headline": "City of Jacksonville CFO Anna Brosche resigns",
+  "publisher": "Jacksonville Daily Record",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVkRFM0RQeXQ5VkNoQkhfOVRwMEJMVV9HT1BiakRLZ1lNYXBKQl9xbDdZLVRtSXE0aHNMOGNrQWJjZWhUMVh0TkhESnQwRWFCSUN1N1QtTW9pTVpfMGRjSXdOT2dFeXR1QmdlV000d0pJaHpzOXlhUzNrVkZXMVNNdjg4cDluNGdvM2VObzBaNzFrcVNNbGpTdW9n?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
   "person": "Jeremy Pope Interim",
   "role": "CEO",
   "company": "Florida's Citizens Insurer",
@@ -498,7 +614,8 @@
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": [
-   "Kalkine"
+   "Kalkine",
+   "ad-hoc-news.de"
   ]
  },
  {
@@ -986,7 +1103,8 @@
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": [
-   "Exchange4Media"
+   "Exchange4Media",
+   "BW Auto World"
   ]
  },
  {
@@ -1093,7 +1211,7 @@
  {
   "person": "Arthur Dimitropoulos",
   "role": "CEO",
-  "company": "Red Nose",
+  "company": "Red Nose ahead of 50th anniversary",
   "movement": "Appointment",
   "role_group": "CEO",
   "sector": "Healthcare",
@@ -1104,7 +1222,9 @@
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWUVIM3BjNF9uaTFPNDM3ZlJjYnUzT0tHbE5JSEsxZFR2NEpoY2pKOE1fQi1tQ3pQbFQzRW1KMmVUOUhxOWdNU3RpLU9PVXZvVVNZTkgzT05FamdER0tHdVh6bVpKRW9JcU56QlgwRHhlUDBaWjJ4TWlmTVk3TXROX3hIR3B0ODMzSWZGUkh3QzBCMGhkS2hSeEg0VFd2V2JxMnRwcWkxZEZOQTlK?oc=5",
   "moved_from": "",
   "moved_from_source": "",
-  "also_reported_by": []
+  "also_reported_by": [
+   "Neos Kosmos"
+  ]
  },
  {
   "person": "Yana Watson Kakar",
@@ -1171,6 +1291,86 @@
   "also_reported_by": []
  },
  {
+  "person": "Steven Powell",
+  "role": "CEO",
+  "company": "Edison International",
+  "movement": "Appointment",
+  "role_group": "CEO",
+  "sector": "BFSI",
+  "region": "Global",
+  "date": "2026-12-10",
+  "headline": "Edison International Names Steven Powell CEO as Pedro Pizarro Retires Early Next Year",
+  "publisher": "Wisevoter",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRzZOSnJ2UTR6b3N6MnN2V1Z4LUEtOGRKN0t5N05jM0VPbEVNR3dwbEF3WnVvWFJLWUFsUFlKUFRYOEthQk42M0JNMU84LUppalJBd1VKREhNdzVzSzlZbVBBaWhLWVNzbGpVeXlMU0NpeXEtRTlBUE8yTHRoRnEtYldzRnBDUU9rVXBN?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Kirti Naik",
+  "role": "CMO",
+  "company": "Powerlaw Capital Group",
+  "movement": "Appointment",
+  "role_group": "CMO",
+  "sector": "Education",
+  "region": "Global",
+  "date": "2026-12-10",
+  "headline": "Powerlaw Capital Group Appoints Kirti Naik as CMO and Gary Hsueh as CFO",
+  "publisher": "citybiz",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN1o4TG1fSlJvdXBkNDlXcEt4aTBoczdfUmRZaHlsNWo3djJsSzMzUktMXzhKclY0MEhoWUlmLVVSM05tWFJyVkg0c3I4ajRKT2VOUHpXSm9TUFFjNjJtUnV6MXk5NFNWb1FXaWxlWnNkV3Q4dHZaWWJCOFNnRWl4WDk2cUZua0ttZHluTTBnVE43SV9WMEVHLVBFanVTcUVFTEpLbnZXWk5WeVhkSDY0?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Archana Lal Erdmann",
+  "role": "Vice Chancellor",
+  "company": "Movements. Dr. Lal PathLabs",
+  "movement": "Appointment",
+  "role_group": "Academic Leadership",
+  "sector": "Healthcare",
+  "region": "Global",
+  "date": "2026-12-10",
+  "headline": "Movements. Dr. Lal PathLabs appoints Dr Archana Lal Erdmann as VC of board",
+  "publisher": "Medical Buyer",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNalVXWThMcTZpbm1zdjJQN0s0YkJQNnBUZmk5OXduT2swTjdqc0FrcVBzNkdWM0JJYjczLTIzVXNIc0VJQlFmdU1tX19YX2RtMlp0NEdDNDNPSS1LLTBmMkhSTDUxTlFDcUJOYkQ0azl2TXUtQTk2VDhJWmRmR0FmeUNBdVFiSl9BbEVRN2JYa0F5WDRM?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Sandeep Dhodi",
+  "role": "Senior Director & Head",
+  "company": "BharatPe",
+  "movement": "Appointment",
+  "role_group": "Board & Directors",
+  "sector": "Corporate",
+  "region": "India",
+  "date": "2026-12-10",
+  "headline": "Sandeep Dhodi joins BharatPe as Senior Director and Head of Partnerships – PA/PG",
+  "publisher": "Exchange4Media",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNM0g1a3VubXZPdExucWxlRVRVcG1UaGZ4UWgwV2lrcGNtUThsYTEtTU8tVTU3MmFVX1N0a0EyYU9jVHNwUUpqMG5NV1lLTHRtNVI2NkdKTU1BRWRkNFloMmNzdVVFTjlhNm9lcGc3MjN6UXBIaUhQa18wNzVqWDlhV1JQUUplcVZ4aFRNYkVnMFBNTGpnbnBtVjFZdVhnTExQd2l1ZUhCTDBYTTNubW1LZFVQR2wxeTYtVWNjakF3eENVRVBYWDh6R2hZeEx4dUp1ME9VNmtIa0Q?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Kaleeswaran Arunachalam",
+  "role": "CFO",
+  "company": "United Spirits",
+  "movement": "Appointment",
+  "role_group": "CFO",
+  "sector": "Corporate",
+  "region": "Global",
+  "date": "2026-12-10",
+  "headline": "United Spirits Appoints Kaleeswaran Arunachalam as CFO; Pradeep Jain Moves to Global Diageo Role",
+  "publisher": "Aabkari Times",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ0E5eVpIZlZ6NWZCRndzTS1WdmZiSjlQMElXYThGRUFQWm54bTFNdGFQWjA3ZGJlWkJsYUI0bHA0RHdWdXRBQVRMZnpKNjV3WkFVTUVUQWVuZC1QYjE0WTU2b0RVNlZZcm9yTVktZTZJTm14dWMzeWx0UEFBdU9KYi1Sa0Q0eGpQVnZ4VXVtTUI0ZmpNRlRFVEppWUtpNUxzcFUzb2l0Q3pCcHc?oc=5",
+  "moved_from": "Crompton Greaves Consumer Electricals",
+  "moved_from_source": "cross-reference",
+  "also_reported_by": []
+ },
+ {
   "person": "JNU Professor Amitabh Mattoo",
   "role": "PRO Vice-Chancellor",
   "company": "GITAM",
@@ -1209,22 +1409,6 @@
   ]
  },
  {
-  "person": "Matt Frye",
-  "role": "CEO",
-  "company": "HCA Florida West Marion Hospital",
-  "movement": "Appointment",
-  "role_group": "CEO",
-  "sector": "Healthcare",
-  "region": "Global",
-  "date": "2026-12-09",
-  "headline": "HCA Florida West Marion Hospital names Matt Frye as CEO",
-  "publisher": "352Today.com",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTjEtU19xdGM3VW5jcE51bmh3MzdjNmk5b0M4OV9wQWZ1ZkRSb1pRTXphNGd4MVhmbE1XTGRJWjhxZ0wtcTlQN3dsT1JuMTVJWTdBdUtIUVRSUlBpaHhRX3JiREUxdXFaOGNJUDNSbEppTElQLTNTV3hlazNCdWc5NlFkODlMRlVETVJOSmZ3Uzk2Q2s?oc=5",
-  "moved_from": "",
-  "moved_from_source": "",
-  "also_reported_by": []
- },
- {
   "person": "Kaleeswaran Arunachalam",
   "role": "CFO",
   "company": "Diageo India",
@@ -1238,6 +1422,22 @@
   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWXRwRlRmTG5ONHBMRmFSOHQ2T1dveF8wR0d5Tk1TYzI4clZTdWRUVXdtd3hkbXdidmlMNTRieXZmYjlyam8tZmw0bENVeklHUms1dUZ2dDF6VFgyUWRpRDFhOVU2eEN5aWhlY2NfbjF4VmdvUXFCYjN3dVRxNmNPRVRNdUdrbkhteUFaMEtKanRoNXRvS3BEX2V3TUNZcElscHNxY0tMbWVraHZjZ0FnSlIyOV9NcFR5UFRJRUY3X2M2TlYwSGc2T0RUeENuNkJZZmtKekxkQ3o3OUxtdEHSAeMBQVVfeXFMTmktcU55WGNvN1lwODRoQ3I5ZENLZjNPcnJobjZUNHNJTC0xelhvWHRtU1BSUG1na3RtN0s5MEFfMVZLVEc1ZS1WUjY3X3BaS1RxbzQ2MTM3Tng3elhVd2VEeHBCRGFFUnptLW9oUU5ibE5uMFFMM0habFpYbURTVGJnZ1BpMVFxTW5NZWlFV0dNQ19zRzctTkhhM1Q4S0gxTm5FVHpQUm5CdjZZR2Znc3RSSmRxenM5RGFyekpzNk5zdUVlZ2dYem5tcGRkdHNJYmo0R0pRR1RLeXBmMDc5dUxQQms?oc=5",
   "moved_from": "Crompton Greaves Consumer Electricals",
   "moved_from_source": "cross-reference",
+  "also_reported_by": []
+ },
+ {
+  "person": "Matt Frye",
+  "role": "CEO",
+  "company": "HCA Florida West Marion Hospital",
+  "movement": "Appointment",
+  "role_group": "CEO",
+  "sector": "Healthcare",
+  "region": "Global",
+  "date": "2026-12-09",
+  "headline": "HCA Florida West Marion Hospital names Matt Frye as CEO",
+  "publisher": "352Today.com",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTjEtU19xdGM3VW5jcE51bmh3MzdjNmk5b0M4OV9wQWZ1ZkRSb1pRTXphNGd4MVhmbE1XTGRJWjhxZ0wtcTlQN3dsT1JuMTVJWTdBdUtIUVRSUlBpaHhRX3JiREUxdXFaOGNJUDNSbEppTElQLTNTV3hlazNCdWc5NlFkODlMRlVETVJOSmZ3Uzk2Q2s?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
   "also_reported_by": []
  },
  {
@@ -1418,7 +1618,9 @@
   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWXFMRFhwZldlVkdhQjNSS3lXQXpaSGV5bHRtVXdVbG5Xd0gwSFhpU1ZndkkyaldQaTFudXJVRWxESENvVEVKUW05QXZENlhBZklZN1o3UFpFU2xPNWNfT1VXRmkzZkIwc0J4VHdDNmk2RHpkZmtvZjN3QU1RdkYtQlNLTWZXamZna1lVNHE5amU5ZnE5R3NnRG5KUXROUlVreVE0bGVWcWVXLS0tbGo1Q1RnaGRsbWpheXNRVmVnNmw4YUJ6b0EwSA?oc=5",
   "moved_from": "",
   "moved_from_source": "",
-  "also_reported_by": []
+  "also_reported_by": [
+   "CXO Digitalpulse"
+  ]
  },
  {
   "person": "Nikunj Chhaochharia",
@@ -1697,6 +1899,22 @@
   "also_reported_by": []
  },
  {
+  "person": "Matthew T. Brown",
+  "role": "Senior Director",
+  "company": "Ornua Foods",
+  "movement": "Appointment",
+  "role_group": "Board & Directors",
+  "sector": "Corporate",
+  "region": "India",
+  "date": "2026-12-09",
+  "headline": "Ornua Foods appoints Matthew T. Brown as Senior Director of Brand Marketing",
+  "publisher": "Exchange4Media",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMU0yS19fSkxrTEwwWXVMMFRJeXp5anY2alNDSEU1S3RaTDBjLV91QTg0T0ZjMWtBdnRYb1RvUEF6Z3JNS0JPTDF1a3ZWUUZIeDNuRXBmVEd1d1JEcjZ0M1lpZXV2MzRGLTl5YmZXckp5bFk5ZEx3YXREaG5MSDFCcU1pMU1VMVE5OUlPSXVJQ1pnMVFOTGxqUnZoWUN4SHdZQ2RzanRrREpNMmF1Zk1kUEFMTHVDWDBhdzNicnFTR2QxdEFZbTA4c2hoc3MzWUVqSGRTVQ?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
   "person": "Aruna Pidikiti",
   "role": "CTO",
   "company": "Tata Teleservices TTML",
@@ -1750,6 +1968,42 @@
   "also_reported_by": [
    "BMI"
   ]
+ },
+ {
+  "person": "Suman Hegde",
+  "role": "CFO",
+  "company": "Godrej Consumer Products (NSE",
+  "movement": "Appointment",
+  "role_group": "CFO",
+  "sector": "Healthcare",
+  "region": "India",
+  "date": "2026-12-08",
+  "headline": "Godrej Consumer Products appoints Suman Hegde as CFO, Ashwin Moorthy resigns from senior position",
+  "publisher": "Business Upturn",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaEpPVGdldmxLRXZKalpXWHVlejhvQzl6V04yMHdBRVlrTjdhTXd5blM5dWZ1M2RSNzQ4OW5kTGdTNGQ4bEtZckJ0MVlPU0NwRVgzYl9EdGU4TUs4Q1JwbVJFV2stR3FzdGFjZ3gzQmZTeGNxRjQ2dXRxbkZKZ0oxX180THhqTFBPbXBaT08zWmYwSnF6WEZoaU83b3Z6OFR6MGpNVXZTS2FNX19rbnVZT1RRZUZqWjMzaWs4TERKazhGSV9oWUJIeE9jcW85dw?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": [
+   "Kalkine India",
+   "Rediff MoneyWiz",
+   "Adgully"
+  ]
+ },
+ {
+  "person": "Suman Hegde",
+  "role": "CFO",
+  "company": "GCPL",
+  "movement": "Appointment",
+  "role_group": "CFO",
+  "sector": "BFSI",
+  "region": "India",
+  "date": "2026-12-08",
+  "headline": "GCPL appoints Suman Hegde as Chief Financial Officer",
+  "publisher": "Exchange4Media",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkNRNFZBM2VhRmlZMWEyRFBMZERTakhucTFJYklJdEhEZTZOSUxwM1JsTnRtZW1BcnBpUlZWUHB3ZXRwWGhuSTlUNndUZ1JFd2ptdTJOR0ZHNFVMb3UtZk5rOVpWTDJYTi1qd21FQzBOM1JIaXlaSzVZVnB4dGNyd25wVklkTjFhOHptRjdGT2RzNnlNMEM0ZnNlUjNpZUI0X1ZUcDZrRDdFUFNEVFEzdUFqQ1d1NmM?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
  },
  {
   "person": "Abigail Jenkins",
@@ -2284,41 +2538,6 @@
   "headline": "Arun Kumar Singh Takes Charge as Executive Vice Chairman and CEO of MC²+",
   "publisher": "Indian PSU",
   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44WTBEa0o5VDdicFZfSGNDcmFWU2p0Sm5tczVpYmZtbXktYVdxZFZhWkc1RE1iNERkT09GTnBIamdBMG5zemlKaEZGQm5QajI5dkdoNDk3RFVGSXF1VTdjY0V3?oc=5",
-  "moved_from": "",
-  "moved_from_source": "",
-  "also_reported_by": []
- },
- {
-  "person": "Suman Hegde",
-  "role": "CFO",
-  "company": "Godrej Consumer Products",
-  "movement": "Appointment",
-  "role_group": "CFO",
-  "sector": "Healthcare",
-  "region": "India",
-  "date": "2026-12-08",
-  "headline": "Godrej Consumer Products appoints Suman Hegde as CFO, Ashwin Moorthy resigns from senior position",
-  "publisher": "Business Upturn",
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaEpPVGdldmxLRXZKalpXWHVlejhvQzl6V04yMHdBRVlrTjdhTXd5blM5dWZ1M2RSNzQ4OW5kTGdTNGQ4bEtZckJ0MVlPU0NwRVgzYl9EdGU4TUs4Q1JwbVJFV2stR3FzdGFjZ3gzQmZTeGNxRjQ2dXRxbkZKZ0oxX180THhqTFBPbXBaT08zWmYwSnF6WEZoaU83b3Z6OFR6MGpNVXZTS2FNX19rbnVZT1RRZUZqWjMzaWs4TERKazhGSV9oWUJIeE9jcW85dw?oc=5",
-  "moved_from": "",
-  "moved_from_source": "",
-  "also_reported_by": [
-   "Rediff MoneyWiz",
-   "Adgully"
-  ]
- },
- {
-  "person": "Suman Hegde",
-  "role": "CFO",
-  "company": "GCPL",
-  "movement": "Appointment",
-  "role_group": "CFO",
-  "sector": "BFSI",
-  "region": "India",
-  "date": "2026-12-08",
-  "headline": "GCPL appoints Suman Hegde as Chief Financial Officer",
-  "publisher": "Exchange4Media",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkNRNFZBM2VhRmlZMWEyRFBMZERTakhucTFJYklJdEhEZTZOSUxwM1JsTnRtZW1BcnBpUlZWUHB3ZXRwWGhuSTlUNndUZ1JFd2ptdTJOR0ZHNFVMb3UtZk5rOVpWTDJYTi1qd21FQzBOM1JIaXlaSzVZVnB4dGNyd25wVklkTjFhOHptRjdGT2RzNnlNMEM0ZnNlUjNpZUI0X1ZUcDZrRDdFUFNEVFEzdUFqQ1d1NmM?oc=5",
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": []
@@ -22277,6 +22496,22 @@
   "headline": "Alkem Laboratories Appoints Bipin Lokegaonkar As CISO",
   "publisher": "APAC Media",
   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRWNud2lIWW16Q0JaYWV0OFpCekV3ZVdUWHMtT1BGcWUtWHpjMm5VdHlXbUF6U0p2RGNMTU5qcTJERUo2TkFRLXR4a2NGQ01SWEtTTXI1QlZkWlc4dU5aelJYbU4tZnJwRlJQZS1ieThuT1lLN2NlZ0N6M1gtVFZLU3JUaVJVNDRzZWFLWUFpeVo3SFh6?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Bipin Loke",
+  "role": "Chief Information Security Officer",
+  "company": "Alkem Laboratories",
+  "movement": "Appointment",
+  "role_group": "CISO",
+  "sector": "Pharma",
+  "region": "Global",
+  "date": "2026-11-04",
+  "headline": "Alkem Laboratories Appoints Bipin Loke as Chief Information Security Officer",
+  "publisher": "digital terminal",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT1Y3UUlUZWZORkhmWmpTX1UxU0pXREc0YWZVSjJUNmhvVm1QR252UGpOV1FEMGRONWpUdEpmamtNTXYxZ1EzZzhmOFdZR21ROWJsRld2V01MTmYtZWNHZ0dBTXlXMFdqakNQaUxnTmdSODRpeVpBdmtobGFQaFJ3d3FIdzVsZ3pTOV9oOC1fTGtsSFRudmk2WHJqcDMyX1ZQWUNyS3pBZ3o0TjTSAbgBQVVfeXFMUDNtc01veGVmTXlLZm1lYi1LWXBWZ2JjelJDZFVNeGVlSm1mREttUWt6Nm0xWVprc0V0SGNaeVYyX3BNMFlrZ0t2bThMMlpzckJPT2VhTTNwRWFBNkgzZl8zYmFaMXQtQllOQm1Vc3R5aXZjbjJzVVdYUUloMFFRUTJmck1CNGpFRFFJQllUYWh4SjdsQ1o3c2ZGTUc0S2FORzIzWFhaQ2RLSDV6emlLUFJGUHFDVFRPNg?oc=5",
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": []
@@ -43730,6 +43965,25 @@
   "also_reported_by": []
  },
  {
+  "person": "Thomas A. Fanning",
+  "role": "Chancellor",
+  "company": "University System of Georgia",
+  "movement": "Appointment",
+  "role_group": "Academic Leadership",
+  "sector": "Education",
+  "region": "Global",
+  "date": "2026-10-01",
+  "headline": "Thomas A. Fanning Named Next Chancellor of Georgia's University System, Succeeding Sonny Perdue",
+  "publisher": "Wisevoter",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT0NMckd1MHo2RGhpRzdiLUxTTTRTXzN1RmZUS194Qzh5NmNTOGlnOGRlLXBVNGNnX0tOUUxleThvMmtkRWhja2ZyN3RxVGtXdG9kWnA3LUlRdnBOMkN4aTJwQmJQZzlZM3lXdlZIR0lObFpMNV8yeG5LUzhuOTBBNko1dEIyTk42Uk5RQlU3VW1MdFk4dkI1Tk1QRQ?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": [
+   "Valdosta State University",
+   "13WMAZ"
+  ]
+ },
+ {
   "person": "Lavanya Mundayur",
   "role": "CMD",
   "company": "Govt",
@@ -44233,24 +44487,6 @@
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": []
- },
- {
-  "person": "Thomas A. Fanning",
-  "role": "Chancellor",
-  "company": "University System of Georgia",
-  "movement": "Appointment",
-  "role_group": "Academic Leadership",
-  "sector": "Education",
-  "region": "Global",
-  "date": "2026-10-01",
-  "headline": "Thomas A. Fanning Named Chancellor of the University System of Georgia",
-  "publisher": "Valdosta State University",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORFUySVlXYlRzZTZDN0x3UHFmNmpBWXVqSndOdWhWam14MWZqai12ZHhZaVJyYjlqV0QxZXkweVJRNnpWZVlCa20zTTIxczh6LXhyS3k1c0lUc0pRMWpiRFdydXhNZlV4QXV4WTdEdnU4dDcyZmIwSURYRlpnOXl5U2hvVU1JUVh3WnBRR2VNTXFFMFJiMzlSMUtxVkpEVWkyNVV3MDc1WUY4QS13dE10R3hZUm1HbXp0QmFvT2NqVFRZSVZY?oc=5",
-  "moved_from": "",
-  "moved_from_source": "",
-  "also_reported_by": [
-   "13WMAZ"
-  ]
  },
  {
   "person": "Benjamin Halladay",
@@ -105690,6 +105926,22 @@
   ]
  },
  {
+  "person": "Tara Brown",
+  "role": "CEO",
+  "company": "Momentum",
+  "movement": "Appointment",
+  "role_group": "CEO",
+  "sector": "Education",
+  "region": "Global",
+  "date": "2025-10-31",
+  "headline": "Momentum Appoints Baltimore’s Tara Brown as New CEO",
+  "publisher": "Baltimore Jewish Times",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMmlTeW02SnVyUVA3eldNY1hRcE1sTFhkRlVldkFPclhIZzhyYl9SOUpVZ014bkpyVUl4VFZlWWJUUTdWQ2FpLUdEX1h4M3BHMmRTYk9jamFDYmVpTVRGNUtKdEZxMWdhWi14QTlQODJnbXlQakxhVVBoMmJfdV95czhUck8ydw?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
   "person": "Rajeev Yadav",
   "role": "Deputy CEO",
   "company": "AU Small Finance Bank",
@@ -105735,22 +105987,6 @@
   "headline": "Jonathan Licht named president, chief scientific officer at Van Andel Institute",
   "publisher": "The Cancer Letter",
   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1acmZ4SVlxWkFTSFIzQlp4WGY1anM4MlYyNzVPWTU3OG1SMkpGUjRkVFA4ZDBJS2l6ZUVrMEtMUGdGMm1ldjFONnFBY210ZDkyekNYQlpmbGlIUQ?oc=5",
-  "moved_from": "",
-  "moved_from_source": "",
-  "also_reported_by": []
- },
- {
-  "person": "Tara Brown",
-  "role": "CEO",
-  "company": "Momentum",
-  "movement": "Appointment",
-  "role_group": "CEO",
-  "sector": "Education",
-  "region": "Global",
-  "date": "2025-10-31",
-  "headline": "Momentum Appoints Baltimore’s Tara Brown as New CEO",
-  "publisher": "Baltimore Jewish Times",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMmlTeW02SnVyUVA3eldNY1hRcE1sTFhkRlVldkFPclhIZzhyYl9SOUpVZ014bkpyVUl4VFZlWWJUUTdWQ2FpLUdEX1h4M3BHMmRTYk9jamFDYmVpTVRGNUtKdEZxMWdhWi14QTlQODJnbXlQakxhVVBoMmJfdV95czhUck8ydw?oc=5",
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": []
@@ -113684,7 +113920,9 @@
   "also_reported_by": [
    "Manufacturing Today India",
    "Elets eGov",
-   "ET EnergyWorld"
+   "ET EnergyWorld",
+   "PSU Watch",
+   "Indian Masterminds"
   ]
  },
  {
