@@ -1,5 +1,21 @@
 [
  {
+  "person": "Kiran Mani",
+  "role": "Head",
+  "company": "Open AI’s Asia Pacific and Japan",
+  "movement": "Resignation",
+  "role_group": "Business Heads",
+  "sector": "BFSI",
+  "region": "India",
+  "date": "2026-12-13",
+  "headline": "Open AI’s Asia Pacific and Japan head Kiran Mani quits in six months. Who is he?",
+  "publisher": "The Week",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdmFZMTF2NEJVU1pFeEFqc3A2V3JXaXEydjF4T2hmZVRCUHVMbnZ3M3hXeHhubzNJdzdTN3ROaG5xbFhqNzJDaGRMZnJ2SWFfUWFoRF8xc18tbnRPbTNhcWFOWkpXNXB2Z0pRRWw4b3gzYUVBUzl3MFFLa1k4UldfbDRtYnBCaXZ2ZXUySHI2NVQwWm5HYldJRi1kc1RFMG1McVIzNnhwSjlNbWphMzR4bnFMOU5Yd1p5anlDaElYLUEyai1mT3BtWVln0gHPAUFVX3lxTFBhYlA4Mld4OGtUTjI0TzBqUHhkR1JjNjhxVnJudmhwaTl1ZHlHaVZxMkt4aUY3V3dnMi1kRGt3WHhuMlFwd1l6dEh3LVppbjdpZnhsOEVwX2xBUGFtQXRmX0dYRXZjd3RJM1ZGV3VVLWk3SGdmZ0VVYnJuaDQyODdtY1U5Q2tQSEFDSVVRSEtKWFQ3UTItaHRxX1RPRFFiUV9TWTFrSkRjcUdjZXJRSTJiTzhGTWxiTC05azZCRE8xRTREZXoyRDgtcnRrcmc1RQ?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
   "person": "Miloni Shah",
   "role": "Independent Director",
   "company": "Toss The Coin",
@@ -96,13 +112,13 @@
   "also_reported_by": []
  },
  {
-  "person": "Madhavan Raghavan",
+  "person": "Madhavan Venkataveera Raghavan",
   "role": "CEO",
   "company": "Waaree Renewable Technologies",
   "movement": "Appointment",
   "role_group": "CEO",
   "sector": "Education",
-  "region": "Global",
+  "region": "India",
   "date": "2026-12-12",
   "headline": "Waaree Renewable Technologies names Madhavan Raghavan CEO, reshuffles board",
   "publisher": "IndiaIPO",
@@ -110,7 +126,8 @@
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": [
-   "ET EnergyWorld"
+   "ET EnergyWorld",
+   "scanx.trade"
   ]
  },
  {
@@ -141,6 +158,38 @@
   "headline": "Capital Good Fund CEO Andy Posner Steps Down After Almost Two Decades",
   "publisher": "Wisevoter",
   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWjM0dnNzVHFfeDdZR00td0lEUkVNRFJxQzFhc3hVSF82NlNONW90bmxtZV9pbUVaOHUya0tNaUZLTTZ2YWxjcm5WbEdaemtPNi1seGRYbl9YVkNSbHB2RGN1N2pjMTRXaVlkd0ZuZnlfV1ZCM0FSSU1Lb3V4YjNuT3FiUTd3VmpBMjd3OFlhMFdoMkk?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Andreas Pettersson Rohman",
+  "role": "CFO",
+  "company": "Studsvik",
+  "movement": "Appointment",
+  "role_group": "CFO",
+  "sector": "Healthcare",
+  "region": "Global",
+  "date": "2026-12-12",
+  "headline": "Studsvik Appoints Andreas Pettersson Rohman as CFO",
+  "publisher": "TipRanks",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZmhhMDMzOE05VnpmRy1Sd3dQUjl3eUpPeXFCUV9aR1FZS1lJaUZaYXYtN3dQdms1aWJ5U2U2d0xJZ1R5QnpjdUEwRUxxWTZYWWt3eDV3bHFuWVpWQlp3MGtycm5qQWdPRWhlb3B2NTF1WEIyMjlpWGFpam5yamJVQVVPQnVMTzEwNEZGRkZIa1l4NVZDS29pZnNIcTNhcjlOMU9RUA?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Jason Harper",
+  "role": "CEO",
+  "company": "Cricket Canada",
+  "movement": "Appointment",
+  "role_group": "CEO",
+  "sector": "Corporate",
+  "region": "Global",
+  "date": "2026-12-12",
+  "headline": "Cricket Canada Names Jason Harper as Chief Executive Officer as It Works Toward Reinstatement",
+  "publisher": "Wisevoter",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTU83dEo0Rjhlc24zTEc5bThiYXdJNjVTZEd1YmF6ekt6cnQ0eUpyR3N6WFpLT2V2MUdsamlfajdLbVYtdGtNWk5zTGRFb2Zsc3VFQTZRZU9oS2J4cTI3eHRaTjkycFg1Mm9JWVEyaFAtXzBwMEZxdXE5TEZyYmlCdXRGeVZFb2R4RFE?oc=5",
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": []
@@ -692,12 +741,14 @@
   "sector": "Healthcare",
   "region": "Global",
   "date": "2026-12-11",
-  "headline": "City of Jacksonville CFO Anna Brosche resigns",
-  "publisher": "Jacksonville Daily Record",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVkRFM0RQeXQ5VkNoQkhfOVRwMEJMVV9HT1BiakRLZ1lNYXBKQl9xbDdZLVRtSXE0aHNMOGNrQWJjZWhUMVh0TkhESnQwRWFCSUN1N1QtTW9pTVpfMGRjSXdOT2dFeXR1QmdlV000d0pJaHpzOXlhUzNrVkZXMVNNdjg4cDluNGdvM2VObzBaNzFrcVNNbGpTdW9n?oc=5",
+  "headline": "Jacksonville CFO Anna Brosche resigns, effective end of January 2027",
+  "publisher": "Yahoo",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVldhdy14NzR3emhqNU1RbFBueWhETUNCbnY4VWxvbFZyeHFNVkhwQWdWWXBTVmhNSFpFRnhKMzBjY3pzZlpTNER4d2lSZGlZZVFST1BJZDdrQUVSOUpJNGt5dHdpdmwyb0xZV3RNOVNpeXJyV1ZsS1drZjFpUDFfNG9DTENwLWRHQ0xRalYwdGh4Qlp6MFE?oc=5",
   "moved_from": "",
   "moved_from_source": "",
-  "also_reported_by": []
+  "also_reported_by": [
+   "Jacksonville Daily Record"
+  ]
  },
  {
   "person": "Jill Kenney",
@@ -745,6 +796,134 @@
   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaGl1YU14YktwQ1hMWU9xV1JIX1FraUYzSkhQVWVKUWxLN1RpdkxEZ2IxR2VIc19fQ3k3eUJsMXFJZkstWjlMbXNJVkU1N3lZbm5oSEFjekFkOWtSZVJxeW9vZ0NOT3ltaUgya0lsOWFLNmI5UGJZQ3B0SVN4OUNVTXZKZHdiN0E?oc=5",
   "moved_from": "",
   "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Following Lee Kelvin Soon Sze's",
+  "role": "Chairman",
+  "company": "Simpple",
+  "movement": "Resignation",
+  "role_group": "Chairman",
+  "sector": "BFSI",
+  "region": "Global",
+  "date": "2026-12-11",
+  "headline": "Simpple Ltd. Announces Gan Hong Loon as New Chairman Following Lee Kelvin Soon Sze's Resignation",
+  "publisher": "Kalkine Media",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNlFtbXFpQ2h6anVhN0EwSkd6YmdfXzR0UXZidFg4czZtUUxwRUpBR0FfRnlZckp0NHV4bURROVY2OXRXcGFNSlVud1hQVEx6eGx5V1VPbzExUzJESXJFUl8tQ1hrdGlNRVFxT3l5dER5VVNlU0I5cWxwUkVsZDl2ZGgyX3hILVp6M0xNV3RsODdjQ2s3bFdnbEg0VnFLOG91Ny1lODFkUXVsZzR2UUFaaEEzLUFuRzFqdjM5RlBXUzZ2WEVuRHJwR3hBb2JONjViUG5IY2VCbmg?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Joshua Murray",
+  "role": "CFO",
+  "company": "Corcept",
+  "movement": "Appointment",
+  "role_group": "CFO",
+  "sector": "BFSI",
+  "region": "Global",
+  "date": "2026-12-11",
+  "headline": "Corcept Names Joshua Murray CFO, Effective Dec. 14, 2026",
+  "publisher": "Briefs Finance",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPakZtYnhtMV9hQUE5M2Q1bnN0VUpVeUFDNmVmZHVCdm5HZUE3eTFmREdkR1NxMXM1QlJrcXl3VG5KVWxHUnBnbjRjbWlJd2xveEpPRENUcEtwcy1HYzVUNzRWWUpYMWQ0bnFyUFpkQXlWZ3VhcFhwVXFMQmJCQWhRWW1mODk2aEd4?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Jimmi James",
+  "role": "Head",
+  "company": "Eisai’s India Global Capability Centre",
+  "movement": "Appointment",
+  "role_group": "Business Heads",
+  "sector": "Pharma",
+  "region": "India",
+  "date": "2026-12-11",
+  "headline": "Jimmi James Appointed Head of Eisai’s India Global Capability Centre",
+  "publisher": "https://hrtoday.in/",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZFhtNGxMZk1uSFBVRFRKZzl5UXg5WVN1WkZJbHJiRkpQLXhJNjdxeHlWVmxOSUNRRGZrWFlWS3N3TXplOHVlaHp4a2Yya0pBclllbzRqUFduTlQxS0Fqc25pOEVpWGxuVEVUZ2hmUF9wSUt0VmF3dEVhNWxvRDRXVWhZUktaWnVNQ2pnYjlabkY?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Scott Shrake Set",
+  "role": "Director",
+  "company": "UNL's Raikes School July 1",
+  "movement": "Appointment",
+  "role_group": "Board & Directors",
+  "sector": "Education",
+  "region": "Global",
+  "date": "2026-12-11",
+  "headline": "Scott Shrake Set to Become Director of UNL's Raikes School July 1",
+  "publisher": "Wisevoter",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbENKYnM2RHlUdnNpb05XWm9jQUJkNFlwdzdHdmY3LUZmalRKbjlSdTZQXzE3alFfOTFodjgzdkVmaW1zY1VIUXlaM3hTNzAxMFFVc2hWenR3NF9rTlNpc0dNaDA5MGViTm1jSHZfSFdFUU1MQk5BeXJMWDYwaXMtME9yV1ExcXd4QUtLaTRPdmFwTGh5aEE0WDBoM0NtVWM?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Enrico Galliera",
+  "role": "CEO",
+  "company": "Stellantis",
+  "movement": "Appointment",
+  "role_group": "CEO",
+  "sector": "Education",
+  "region": "Global",
+  "date": "2026-12-11",
+  "headline": "Stellantis Appoints Enrico Galliera CEO of Maserati; Santo Ficili to Continue as CEO of Alfa Romeo",
+  "publisher": "Novus Press Bulletin",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNa3hZdGRpNmRJaE1PSzJKNENHbGQxTFFaWV9LbDZVYWVOTXFDMzU5Qzl0eFNnNVBEMlFLdnRyWS1CUEYtVVhTRWo2WGV4cUdudWhRRFFmRVZlYjh6NXJZaWRSdUU0a1YtMkdyRW5EMG44bU5DSXNCdjU5bFBkcFFEM2J0andLV2xTb3NXSUVYcjRLSVRlcnJEcUpQWjgzUHBWTWdfOG1tY1o3andpLVdlbmNIT0Z2MDVtcjVacXN3dmFaVjN5WUM3ZlZnZkhxam93?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Park Jiwon's Same-Age Sons",
+  "role": "MD",
+  "company": "",
+  "movement": "Promotion",
+  "role_group": "MD",
+  "sector": "Education",
+  "region": "Global",
+  "date": "2026-12-11",
+  "headline": "Doosan Group's Fifth Generation Takes a More Active Management Role... Park Jeongwon and Park Jiwon's Same-Age Sons Promoted to Managing Directors",
+  "publisher": "아시아경제",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0Rjg5YXlqWFQ2d2Z6bU1xREtwYS1wVWZnVU00UWhYTEthbUhZRElFaENCX2xEN2JIZy1BbzBScWNiRkw5NlZqSDh1SFFLZ1hNaDZfWWxmWUlvWTVrU1hrNDV4QTU?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Brian Reid",
+  "role": "COO",
+  "company": "Indium Corporation",
+  "movement": "Appointment",
+  "role_group": "COO",
+  "sector": "Education",
+  "region": "Global",
+  "date": "2026-12-11",
+  "headline": "Indium Corporation Names Brian Reid Chief Operating Officer, Effective Immediately",
+  "publisher": "Wisevoter",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZHpnY2hsMWp5TGt1blV1RDZQaUNzTG9oVEFfUXM5dDJqVEk2REV1TGhuWkdZNTM4am80WTZEeEpvZHMyYWNGMUlyUmdBYnA3Yy1EM01UcFA5eHVOTEtZY25oZng1QURpWEVWaFlOMUI4eVphYkhpRVNTVEJCazJTV3UxTE5XVkRD?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Ahmed Essam",
+  "role": "CEO",
+  "company": "Fiber firm Exa Infrastructure",
+  "movement": "Appointment",
+  "role_group": "CEO",
+  "sector": "Corporate",
+  "region": "Global",
+  "date": "2026-12-11",
+  "headline": "Fiber firm Exa Infrastructure appoints former Vodafone UK chief Ahmed Essam as new CEO",
+  "publisher": "Data Center Dynamics",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdGdHUUhRU2F4Z3RUeXlDeGRhM0VrZ3cxTWlkd2xEYlhCdlNzX3oyRlRUMEtTVnZyY05KX25yWGdvd055QUQyT25HNUVRS2d3emU2S25zNS1ONGNmQXBrVEVRLV8wLTFHN3ZTbUtCUnhPa3dVMXpXeERuclRiRmhBeHRvZlctd01EaUtxdktIWDFhdVQxUGNITnJyTWczemxZd0JMTUluVndrbUJZZC1UUEtPRjVZeXhmY1lsaGFGTWFUVEdkWnZNdGRR?oc=5",
+  "moved_from": "Vodafone UK",
+  "moved_from_source": "headline",
   "also_reported_by": []
  },
  {
@@ -976,7 +1155,8 @@
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": [
-   "citybiz"
+   "citybiz",
+   "Truck News"
   ]
  },
  {
@@ -1601,6 +1781,23 @@
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": []
+ },
+ {
+  "person": "Usha Ananthasubramanian",
+  "role": "MD & CEO",
+  "company": "PNB",
+  "movement": "Appointment",
+  "role_group": "CEO",
+  "sector": "BFSI",
+  "region": "India",
+  "date": "2026-12-10",
+  "headline": "PNB appoints Usha Ananthasubramanian as MD and CEO",
+  "publisher": "Elets BFSI",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOWx2clZucG5pS3Y0SThKR0pqbDhmUHpOdG11NkZWRGNvbzBnV040M2tsZ2pDM25Wd21JdEhYRGV0TWNueGxveHhhQU9EWjFzY1hpSUFxWlJUY1VQSndQSGVjTEZiNEpfcFpGejMwanhhLWdEX3lIZHZab3VYbGQ4VGZPR2dfUGM?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": [],
+  "article_url": "https://bfsi.eletsonline.com/pnb-appoints-usha-ananthasubramanian-as-md-and-ceo/"
  },
  {
   "person": "JNU Professor Amitabh Mattoo",
@@ -3099,7 +3296,8 @@
    "The Straits Times",
    "News Today",
    "The Economic Times",
-   "Times Now"
+   "Times Now",
+   "PropNewsTime"
   ]
  },
  {
@@ -93092,6 +93290,22 @@
   "also_reported_by": []
  },
  {
+  "person": "Kiran Mani",
+  "role": "MD",
+  "company": "OpenAI",
+  "movement": "Appointment",
+  "role_group": "MD",
+  "sector": "Corporate",
+  "region": "Global",
+  "date": "2026-03-25",
+  "headline": "OpenAI appoints JioHotstar's Kiran Mani as managing director, APAC",
+  "publisher": "ET BrandEquity",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPU09mU3Y3X3NTbTFvdFhoVFhlNFN3dTVJX3VOUWdRQ1c5bF9GU1lMU2lRenNVODZvLUZzaEE3bU1qaG03MkVZeTAzY2x3bHktVkJCb1JWY3lMVkhVUGo0Mmd4endUamo2S1VZU3g3NlVTblpZNlliSHpQNldZT09ZcTNrTDlsdWFPbjNxbFZ5TlhtaF9HTW9oQkRoVnl6RmNWT0pQRHJGd3dqMEdYUFVDa0ZJRGd1cTQ2T0p4U1NBY0VEeVctc2JvZ1RPWkp2ajTSAdQBQVVfeXFMTUdlMFlMbUtuV1FaeGJURkpSbmZSeUJtZ0JaVmdQbC1MbkhEMmlZUzRrU2JXemRBV0F1Q1ZHbXpGaTB6bzltRzVJVWJJTzJhTC10QlVSTmNndTRYMGV6Mi1xYkdZN3ZBZkdaSTZlaEh5RG0xNktQWFdFVnM4NzlVUWM0RzNQdXhSOWl2RC12N3Fzbk03bkxLUUl1Zkp5RWVEcW5YQTgtbmZRUi1HaWI2c28ydHM4TmU0RnJjQjRpc0YwWDNIU1paSUljNWQxR2ZPaVNHNWE?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
   "person": "Elena Aguarón",
   "role": "CEO",
   "company": "PSB",
@@ -93185,22 +93399,6 @@
   "headline": "HSBC Asset Management Names Thorsten Michalik CEO of Alternatives Business",
   "publisher": "Hubbis",
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMWc0SzgyQWZBLUctM2VwZTRmcTFpWGRUZzN6SkNNd0l3VFRVemJENG40MFU4RGFkOVhlQVo2VXFFZHJzdExGOFd3ZmJQNGJtREc0MG1MSWRPaFAxMEIybmt1c0JldWRaSVBfWHBHMEhLeVZoSUFYSEJDSkVHSDNwNENZRFhheTJUc2ktODFrbEg2M0VsMUt2YVFsMVNfOEoyOXJNVQ?oc=5",
-  "moved_from": "",
-  "moved_from_source": "",
-  "also_reported_by": []
- },
- {
-  "person": "Kiran Mani",
-  "role": "MD",
-  "company": "OpenAI",
-  "movement": "Appointment",
-  "role_group": "MD",
-  "sector": "Corporate",
-  "region": "Global",
-  "date": "2026-03-25",
-  "headline": "OpenAI appoints JioHotstar's Kiran Mani as managing director, APAC",
-  "publisher": "ET BrandEquity",
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPU09mU3Y3X3NTbTFvdFhoVFhlNFN3dTVJX3VOUWdRQ1c5bF9GU1lMU2lRenNVODZvLUZzaEE3bU1qaG03MkVZeTAzY2x3bHktVkJCb1JWY3lMVkhVUGo0Mmd4endUamo2S1VZU3g3NlVTblpZNlliSHpQNldZT09ZcTNrTDlsdWFPbjNxbFZ5TlhtaF9HTW9oQkRoVnl6RmNWT0pQRHJGd3dqMEdYUFVDa0ZJRGd1cTQ2T0p4U1NBY0VEeVctc2JvZ1RPWkp2ajTSAdQBQVVfeXFMTUdlMFlMbUtuV1FaeGJURkpSbmZSeUJtZ0JaVmdQbC1MbkhEMmlZUzRrU2JXemRBV0F1Q1ZHbXpGaTB6bzltRzVJVWJJTzJhTC10QlVSTmNndTRYMGV6Mi1xYkdZN3ZBZkdaSTZlaEh5RG0xNktQWFdFVnM4NzlVUWM0RzNQdXhSOWl2RC12N3Fzbk03bkxLUUl1Zkp5RWVEcW5YQTgtbmZRUi1HaWI2c28ydHM4TmU0RnJjQjRpc0YwWDNIU1paSUljNWQxR2ZPaVNHNWE?oc=5",
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": []
