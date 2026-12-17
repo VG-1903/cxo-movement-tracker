@@ -1,5 +1,39 @@
 [
  {
+  "person": "Patricia Ryan",
+  "role": "CEO",
+  "company": "Watsonville Community Hospital",
+  "movement": "Appointment",
+  "role_group": "CEO",
+  "sector": "Healthcare",
+  "region": "Global",
+  "date": "2026-12-17",
+  "headline": "Watsonville Community Hospital names Patricia Ryan as CEO amid financial crisis",
+  "publisher": "Lookout Santa Cruz",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVTM5VWxsMFIyRTNwc1YzVGQzcElZeERraGRmT25FT1ZobExqRUpVZFZKb0x2RzJjeVcyVnU4bkpFUmNLd3E1TWxZWmc0T3VnRlZ6S0lYcDVFZ2FVak93Wjg1VDBDT3BPZE5HZ2tRM3oyM2NXVVM1b1JSQ0hIRmdqZENyTnVtM3RBSFhaQ1o3ZFJ3cWwyV0xTV3g2aUpJeWxmWnctWG1WZw?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Brian J. R. Stevenson",
+  "role": "President & Vice Chancellor",
+  "company": "Vancouver Island University",
+  "movement": "Appointment",
+  "role_group": "Academic Leadership",
+  "sector": "Education",
+  "region": "Global",
+  "date": "2026-12-16",
+  "headline": "Vancouver Island University appoints Dr. Brian J. R. Stevenson as President and Vice-Chancellor",
+  "publisher": "Vancouver Island University (VIU)",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMWZlX2xzSGw3MDdkNnh1VFkxMDE0c3NhSTFPRGl3STdweERMelI3ZTJpbmdmSFgxRmJ5ZjI4ckZJSkZmVnZYNEFoZFJLeVRBOGk5ZHNWeGcyVV9ORFdUMzNFR29mU0FqZUw4d2tFU3M2M2tOcUlwMTkzc0R3d3QtU2p5c1BqU1QxdjVfU0ZxTUR4NkZRQkFZQ19UYTF5dXVYaml0SUgyVVlYUnZRTFE?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": [
+   "Nanaimo News Bulletin"
+  ]
+ },
+ {
   "person": "Lilika Stratigos",
   "role": "CEO",
   "company": "Hinds LifeCare",
@@ -32,7 +66,8 @@
   "also_reported_by": [
    "Rediff MoneyWiz",
    "PRESS Insider"
-  ]
+  ],
+  "article_url": "https://bfsi.eletsonline.com/mridul-gupta-coindcx-ceo/"
  },
  {
   "person": "Ajith Kumar K K",
@@ -470,6 +505,38 @@
   "headline": "Chris C steps down as CEO of Cheil UK",
   "publisher": "Exchange4Media",
   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVjFpazhESG56cFp6dkJFRmF2ak5oQ28xSGRDaUxNOU85RVV1amxhOXRDRklaRnl5Ync5V0VSajZ2dkxKbHdvaTVkeVFfVndLYW9fd2hOWjNvb0lfMVVXdk1zT05CckhGREVjZDZDUzl6aHBSNUdoRjlSNy1NcjNsNlVveXBqWTAzdENoTHZZLXVoT3prZTJlVXdJdzd3OHQ3cFNSdkp6bWQ?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Alumna Is",
+  "role": "Director",
+  "company": "Nationally Ranked Physician Assistant Program",
+  "movement": "Appointment",
+  "role_group": "Board & Directors",
+  "sector": "Education",
+  "region": "Global",
+  "date": "2026-12-16",
+  "headline": "Alumna Is Named Director of Nationally Ranked Physician Assistant Program",
+  "publisher": "Rutgers University",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYVh4NXdsNjJfNW10bVJDeGszUFRXXzhxbjdxTVUxTXB4QVhTZTV1UERkaWZFMlNnakowZjZjcXhXTkZzMVVUSl9PYUlmR1lkQVo1WUswaXk2d0xBX01iMGZRMTgzUXNtY0FtU2d1YWU0OW5Qd1V5aDlOT084OGlpbmlFdEwtTUNrdC1UeWtpQnQ4cXV5bk85ZlNhRVc?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Santosh Singh",
+  "role": "CMO",
+  "company": "LatentView Analytics",
+  "movement": "Appointment",
+  "role_group": "CMO",
+  "sector": "Corporate",
+  "region": "Global",
+  "date": "2026-12-16",
+  "headline": "Santosh Singh Appointed Chief Marketing Officer at LatentView Analytics",
+  "publisher": "https://hrtoday.in/",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb0tKNkxXNEtkVGphc3dJSHFlc0RlQXVhZTBQM1hSNFkzeXBuZElYcTdlR2RZZ0NGVmVvSjdBZGRUQmVSd1RrejRZUVVkUmtXU3FxRU5yVzJ1VHh6Z1dZaXQ1dFRoam85ZUZwQ28waVp3bnREWXNMdnpONm02VGgyMFUzUWJ1VGtlTmhZUXp4cklLbWdTenc?oc=5",
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": []
@@ -1949,6 +2016,22 @@
   "also_reported_by": []
  },
  {
+  "person": "Heath Stroyer",
+  "role": "CEO",
+  "company": "Louisiana Athletics",
+  "movement": "Appointment",
+  "role_group": "CEO",
+  "sector": "Education",
+  "region": "Global",
+  "date": "2026-12-14",
+  "headline": "Heath Stroyer named CEO of Louisiana Athletics",
+  "publisher": "University of Louisiana at Lafayette",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CS3ZYWG5IbEJfQmlJam1qckpBZXJyOXNKa0p5Y050dklWbHlrSHdxNjVWNVN4TUtQWUFjaDJPZkdUb3lSVlFjUmktTWtnT0FIT0hYcEpwZlkxa3h2SkFPUnpaMDY3OW1aNkxnd2dGREFQVExfSnNXLUdB?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
   "person": "Donnie King",
   "role": "CEO",
   "company": "University of Arkansas Athletics",
@@ -3066,6 +3149,22 @@
   "also_reported_by": []
  },
  {
+  "person": "Brij Bhushan's Daughter Shalini Singh",
+  "role": "National Vice-President",
+  "company": "WFI",
+  "movement": "Appointment",
+  "role_group": "President",
+  "sector": "Corporate",
+  "region": "India",
+  "date": "2026-12-10",
+  "headline": "Brij Bhushan's Daughter Shalini Singh Takes Charge As WFI National Vice-President",
+  "publisher": "Outlook India",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVWNZWGE3RHpCa3JjZVpmcG14SkJNQlUxUmtDMDlQQjRQMlBWSWx0dS1OMlJQOGZOUnNMTWJRdnAtRENuN2VxNVRvY0Z2YTY2ZXRxSm1KNm5MM1dJSUpjeXNLTGt3NXcxTGlYREpwYVNLRzBsMHFHLXZidmViMzhFNzVIekdBbzZKVGpXanFhUmNWZ3A4Y18zUndrY1VqWHBKLVJIX3BUcTZ3TkdFcGl2ZkpaQURxdzRzbUJn0gHIAUFVX3lxTE5qVF8wYnEtV3ZLTDZFMDJIcWYxM09mM1B6RnJRcHZzWElVVFhTN0Vpcjk4NnduOGttWDdRVU5oNFdhY285VDh4M0dpRjNyY2ljV2NEeXBqZ19WR3dDazlmOUJTeXdnY1ZLalhTcFZENlVmVkNBRlkwU3ZLWVVsQjVGT1Q3R2ZhN2xiUE1KN3NpRUtqcElTZFRkYUtpTmVuQ19FemdIbHV4OUJuMzNtU3hWeDdKYklocEE5MVJQblV0Z19ZSzlzQWpH?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
   "person": "Jeremy Pope Interim",
   "role": "CEO",
   "company": "Florida's Citizens Insurer",
@@ -3758,22 +3857,6 @@
   "headline": "Vizsla Copper Corp. appoints Keith Bodnarchuk as President and CEO, and Peter Mercer as COO",
   "publisher": "Global Mining Review",
   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZmlsV1RuQXRUa09Yby1zVlpmNEdEbTFfck5MZnlxMTNtMTJpY1NxUHRicG0zN1kySXY0VjZuWFFGUndZU3FBeGxpc3BMUTE3UzhuU0RWWmxQbWt4V0dJVEtrX2F1R0NhNlZGcnlQa3lJUGRRVXpjYS1aTjlCeXAzTlgxZDEyQzIxZFg0UXJqbzE0aE1vUkp0Rlg1TVUxRzU0TW9tMVFNenVxNHM2X2FieklBNHJJVU43WjhHVHhZM01UNUliYzg2M2w5SjZ3eW1QZ2o3ZzM3d2o?oc=5",
-  "moved_from": "",
-  "moved_from_source": "",
-  "also_reported_by": []
- },
- {
-  "person": "Brij Bhushan's Daughter Shalini Singh",
-  "role": "National Vice-President",
-  "company": "WFI",
-  "movement": "Appointment",
-  "role_group": "President",
-  "sector": "Corporate",
-  "region": "India",
-  "date": "2026-12-10",
-  "headline": "Brij Bhushan's Daughter Shalini Singh Takes Charge As WFI National Vice-President",
-  "publisher": "Outlook India",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVWNZWGE3RHpCa3JjZVpmcG14SkJNQlUxUmtDMDlQQjRQMlBWSWx0dS1OMlJQOGZOUnNMTWJRdnAtRENuN2VxNVRvY0Z2YTY2ZXRxSm1KNm5MM1dJSUpjeXNLTGt3NXcxTGlYREpwYVNLRzBsMHFHLXZidmViMzhFNzVIekdBbzZKVGpXanFhUmNWZ3A4Y18zUndrY1VqWHBKLVJIX3BUcTZ3TkdFcGl2ZkpaQURxdzRzbUJn0gHIAUFVX3lxTE5qVF8wYnEtV3ZLTDZFMDJIcWYxM09mM1B6RnJRcHZzWElVVFhTN0Vpcjk4NnduOGttWDdRVU5oNFdhY285VDh4M0dpRjNyY2ljV2NEeXBqZ19WR3dDazlmOUJTeXdnY1ZLalhTcFZENlVmVkNBRlkwU3ZLWVVsQjVGT1Q3R2ZhN2xiUE1KN3NpRUtqcElTZFRkYUtpTmVuQ19FemdIbHV4OUJuMzNtU3hWeDdKYklocEE5MVJQblV0Z19ZSzlzQWpH?oc=5",
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": []
@@ -20371,22 +20454,6 @@
   ]
  },
  {
-  "person": "Akhilendra Kumar",
-  "role": "CEO",
-  "company": "UpGrad",
-  "movement": "Appointment",
-  "role_group": "CEO",
-  "sector": "Education",
-  "region": "Global",
-  "date": "2026-11-12",
-  "headline": "UpGrad Names Akhilendra Kumar CEO, Gaurav Munjal Becomes Executive Chairman",
-  "publisher": "BW People",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN0FvTTZXM2JKbGpfS0ZtUzlEN0ZqSkhlOWtzU3c5cndHY3Q5SDNIVWs4eGlVaDdOWnptOThSeGk4YkktMFZuSU5kaUFuaXNWdlRPR2JURDZpVXdqck1ZSVY4TWs0Y0JBdFl0b2k5dHhBa0dLRU5nZzFWdjNhNXE0amxsUll1YXNsYnd5bC0xSjJOdmJvUnc5VzdWN1FELTkyVGZjd3RCZWNQQS1aNF9EaXlGbw?oc=5",
-  "moved_from": "",
-  "moved_from_source": "",
-  "also_reported_by": []
- },
- {
   "person": "Suraj Singh",
   "role": "Head",
   "company": "Zee Studios Business",
@@ -20398,6 +20465,22 @@
   "headline": "Suraj Singh takes charge as Zee Studios Business Head; eyes bigger multi-language film slate",
   "publisher": "Fortune India",
   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaDhZTVE4enhkRk1wN1F2MzVpYm9HSXRpeUt2MkU2RktOMnpXTUNuY0JMMG9EbzUyMm5jSGxkTm5oSUR6UW5lMUZBMU9VUEZibmlLTW5oam84T3NGajRJTG9LYzJVX19jYV9ISHNTeV82Mm02cHpJY21CZ0FXSEtZSy1NbnNwQWVLSllGamp6UHoxZzdGU3RHWE5ELV9ZVlZ3eU1aVGV4VVRYM0pVYjR2ZFBnN3dfUkhGdl9OUnhvWHVjOWJPaGhMYlNLVUVwMlQxVGxLdW9sTUnSAeYBQVVfeXFMTjkxdDZlcktvQVd6Z195cmIzY3hRclAxQUx5Zy1RVXFkX3VoWDMyRFdSUlR4U0lqYUY5dm9zOEZ5akxac3VWNDFua1BMSk40UzF1RlpFaks1RVFCMkkxXzBieWY3bm42R1FhbGFfRU92a0J4ZXhWSEYwQVdINDdJR3dGN3lUQ1k2WUxweE5VQnJ5MXViNUN4aWFuV0c4S1haOEd2ZjhRTGpiRFB5bTVjTWtZNzIycmNWQ0VvQl9XR1NtWHpiMlhPSlVEWDhZUGFnWkZDTnlzUmxhS3hGN1NMQVQxTzNLc2c?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Akhilendra Kumar",
+  "role": "CEO",
+  "company": "UpGrad",
+  "movement": "Appointment",
+  "role_group": "CEO",
+  "sector": "Education",
+  "region": "Global",
+  "date": "2026-11-12",
+  "headline": "UpGrad Names Akhilendra Kumar CEO, Gaurav Munjal Becomes Executive Chairman",
+  "publisher": "BW People",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN0FvTTZXM2JKbGpfS0ZtUzlEN0ZqSkhlOWtzU3c5cndHY3Q5SDNIVWs4eGlVaDdOWnptOThSeGk4YkktMFZuSU5kaUFuaXNWdlRPR2JURDZpVXdqck1ZSVY4TWs0Y0JBdFl0b2k5dHhBa0dLRU5nZzFWdjNhNXE0amxsUll1YXNsYnd5bC0xSjJOdmJvUnc5VzdWN1FELTkyVGZjd3RCZWNQQS1aNF9EaXlGbw?oc=5",
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": []
@@ -33003,7 +33086,9 @@
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONTYtUG12ZVJ4UHduR2tqQmtPQTlnQmlleU5Qc3AyUi1kLWVqRE9IdURZbU5kc3QzM1VCal8yZFlnQUhDTk8zVzZpU0QtSUFlZHlwbjQyQ1gtQ0QwcG9mdkhsNTcyY2IyRXlIbjJxcTZrdnpOdmFiQnlKNEpySmRDOEtwbzdmSV94Qzg2dlhnMzJ2TURHblFYR2hfSnJIMkN5RXRoZm5uNWxBeUVBV09FTHB1MFBGLUVf?oc=5",
   "moved_from": "",
   "moved_from_source": "",
-  "also_reported_by": []
+  "also_reported_by": [
+   "ETHRWorld"
+  ]
  },
  {
   "person": "Kelsey Cassinelli",
@@ -39019,6 +39104,22 @@
   "headline": "Yotta Data Services Appoints Tanuj Garg As CISO",
   "publisher": "APAC Media",
   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbEVsb2l1eFNjSlo2ZTJGOW9nYkRPZndBVWJvbkhlajBZMTRQd2doX0NZNTBaRHVmVldyN2l6dlRuUFgyM1FmWkZ0MlQ2Z2lxSnVwaWVPQUstZktyckp4eUttOTRoS05pWVlyZWdEOC1NMlUtd19laV9NUndrM2dIdkNPTlo1MGVoZ2FEbQ?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Komal Puri",
+  "role": "Head",
+  "company": "Marketing – India at MongoDB",
+  "movement": "Appointment",
+  "role_group": "Business Heads",
+  "sector": "Corporate",
+  "region": "India",
+  "date": "2026-10-14",
+  "headline": "Komal Puri appointed Head of Marketing – India at MongoDB",
+  "publisher": "CIO&Leader",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZXRNY0dfZ0F5SUZ2QkdUaXhJSm1yOS1TSHpYcl9PdFdiU2trQ0RkczEtUGRtMU1CYkJGQWxiV3UtcVdjbXlYR0tJakNHWWh2QXU1V1RWV1M3UDlocFhPZjhSbS1rckNmWDJMYWxMS0JrYXlVUE5nTHBiZ3lsYVZKa2VPOWNHQVZ4bWgzazln?oc=5",
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": []
@@ -48497,6 +48598,24 @@
   "also_reported_by": []
  },
  {
+  "person": "Haryana DGP O P Singh",
+  "role": "CEO",
+  "company": "anti-drug body SANKALP",
+  "movement": "Appointment",
+  "role_group": "CEO",
+  "sector": "Pharma",
+  "region": "India",
+  "date": "2026-09-29",
+  "headline": "Former Haryana DGP O P Singh appointed CEO of new anti-drug body SANKALP",
+  "publisher": "Legend Officers",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdmFUWkgwQ2xQd3M3M2dEZ2I5RVRYTVhjcUVyODM3bnVlMEltM09vX1JrajduaE9OaTExUmtXQ1p4V2xoZ1BzbEYyM3VIakZaNmVvQjA0Z1Bua1NicDlJS2FZMHM3TnRoSlJpOTFjd1pnN1BBLTBUUENTNDVRX3h2b2lzSkxHcWs2RmhVSHZ3NXA3Q3BNUjZXcFJvMk9fSUstZFE?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": [
+   "thestatesman.com"
+  ]
+ },
+ {
   "person": "Ashis Kumar",
   "role": "MD & CEO",
   "company": "LIC Mutual Fund",
@@ -48516,24 +48635,6 @@
    "People Matters - HR News",
    "Fortune India",
    "afaqs!"
-  ]
- },
- {
-  "person": "Haryana DGP O P Singh",
-  "role": "CEO",
-  "company": "anti-drug body SANKALP",
-  "movement": "Appointment",
-  "role_group": "CEO",
-  "sector": "Pharma",
-  "region": "India",
-  "date": "2026-09-29",
-  "headline": "Former Haryana DGP O P Singh appointed CEO of new anti-drug body SANKALP",
-  "publisher": "Legend Officers",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdmFUWkgwQ2xQd3M3M2dEZ2I5RVRYTVhjcUVyODM3bnVlMEltM09vX1JrajduaE9OaTExUmtXQ1p4V2xoZ1BzbEYyM3VIakZaNmVvQjA0Z1Bua1NicDlJS2FZMHM3TnRoSlJpOTFjd1pnN1BBLTBUUENTNDVRX3h2b2lzSkxHcWs2RmhVSHZ3NXA3Q3BNUjZXcFJvMk9fSUstZFE?oc=5",
-  "moved_from": "",
-  "moved_from_source": "",
-  "also_reported_by": [
-   "thestatesman.com"
   ]
  },
  {
@@ -57548,6 +57649,26 @@
   "also_reported_by": []
  },
  {
+  "person": "Piyush Singh",
+  "role": "Group CEO",
+  "company": "Da Milano Group",
+  "movement": "Appointment",
+  "role_group": "CEO",
+  "sector": "Healthcare",
+  "region": "India",
+  "date": "2026-09-15",
+  "headline": "Da Milano Group onboards Piyush Singh as Group CEO",
+  "publisher": "PitchOnnet",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaG44U2tSYUxkWVl2TXVQeXVrTlRuRDNTd0FnR1ZMS1ppc0xLVy1oZEYzbTRpWGZkVE1RNUFRRGs2V01YV1d2dGNzelI4Szdic0dYYkNEWmM1cE5sQnN4MHh1cWx5MUh4SWRqTjdzcXVOLXpvWDBacWNpa0VySXNGRHhOelJZSHVjZDhPLTI2cy1UV0FUMVNEeU1Ub2Y4TFFidVE?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": [
+   "Exchange4Media",
+   "BW Marketing World",
+   "Adgully.com"
+  ]
+ },
+ {
   "person": "Ranga Subramanian",
   "role": "MD",
   "company": "Blue Dart Express",
@@ -57569,26 +57690,6 @@
    "Machine Maker",
    "STAT Times",
    "hrtoday.in"
-  ]
- },
- {
-  "person": "Piyush Singh",
-  "role": "Group CEO",
-  "company": "Da Milano Group",
-  "movement": "Appointment",
-  "role_group": "CEO",
-  "sector": "Healthcare",
-  "region": "India",
-  "date": "2026-09-15",
-  "headline": "Da Milano Group onboards Piyush Singh as Group CEO",
-  "publisher": "PitchOnnet",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaG44U2tSYUxkWVl2TXVQeXVrTlRuRDNTd0FnR1ZMS1ppc0xLVy1oZEYzbTRpWGZkVE1RNUFRRGs2V01YV1d2dGNzelI4Szdic0dYYkNEWmM1cE5sQnN4MHh1cWx5MUh4SWRqTjdzcXVOLXpvWDBacWNpa0VySXNGRHhOelJZSHVjZDhPLTI2cy1UV0FUMVNEeU1Ub2Y4TFFidVE?oc=5",
-  "moved_from": "",
-  "moved_from_source": "",
-  "also_reported_by": [
-   "Exchange4Media",
-   "BW Marketing World",
-   "Adgully.com"
   ]
  },
  {
@@ -59721,22 +59822,6 @@
   "also_reported_by": []
  },
  {
-  "person": "Sunil Kumar",
-  "role": "COO",
-  "company": "Jubilant HollisterStier Allergy",
-  "movement": "Promotion",
-  "role_group": "COO",
-  "sector": "Pharma",
-  "region": "India",
-  "date": "2026-09-12",
-  "headline": "Sunil Kumar elevated to COO at Jubilant HollisterStier Allergy",
-  "publisher": "Indian Pharma Post",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVW1oRnU1VEN1LXpWc2VrZVhGYjdPLWJFbTYycXRINmVpTnJ4b1ROckUxMVRrTms1WjdwU2tyemJONmR6MHhEMDVETU5pNXVLdXphNG03V3lFSm9kVW95dTJrMkZRLVd5VU13d3JPSDR2V2prZDdleGthY3ZmQy1LMk1Wb1VWODY2OUgxTVBHUzY5R3gyV3QzeF94TDhiUUU0NEt2Y2ljTlNoUy1nZGdhUlNJZ9IBswFBVV95cUxNVW1oRnU1VEN1LXpWc2VrZVhGYjdPLWJFbTYycXRINmVpTnJ4b1ROckUxMVRrTms1WjdwU2tyemJONmR6MHhEMDVETU5pNXVLdXphNG03V3lFSm9kVW95dTJrMkZRLVd5VU13d3JPSDR2V2prZDdleGthY3ZmQy1LMk1Wb1VWODY2OUgxTVBHUzY5R3gyV3QzeF94TDhiUUU0NEt2Y2ljTlNoUy1nZGdhUlNJZw?oc=5",
-  "moved_from": "",
-  "moved_from_source": "",
-  "also_reported_by": []
- },
- {
   "person": "Satendra Singh",
   "role": "CEO",
   "company": "Amber Group’s Electronics Division",
@@ -59748,6 +59833,22 @@
   "headline": "Satendra Singh takes charge as CEO of Amber Group’s Electronics Division",
   "publisher": "Exchange4Media",
   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPR0NZcFo0UE8tU3RvcFUyU2swb3BfRVI4OXRVdXc3TWdBMUFadEpmc0dqVXB3WTVZbGRyQjJEZUcxMW93dlZQTnRxMXc2eWxVOHpMM1BQYmZiVmRxUVRFY0p0WTFocGJmb2NoVFBaak9mRVM3MGRyX0xlVHlRS3ZEOUU1dktneDc1Rk1NbzNFNkFSMHhtczZOdUtwanBKR0Q3SkhqMkpPZ2JLa0RmcTB0eW4yU0pTQ0dPSWRUcWdqZHk3WlVpTFZYb19LREZ6dWRn?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Sunil Kumar",
+  "role": "COO",
+  "company": "Jubilant HollisterStier Allergy",
+  "movement": "Promotion",
+  "role_group": "COO",
+  "sector": "Pharma",
+  "region": "India",
+  "date": "2026-09-12",
+  "headline": "Sunil Kumar elevated to COO at Jubilant HollisterStier Allergy",
+  "publisher": "Indian Pharma Post",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVW1oRnU1VEN1LXpWc2VrZVhGYjdPLWJFbTYycXRINmVpTnJ4b1ROckUxMVRrTms1WjdwU2tyemJONmR6MHhEMDVETU5pNXVLdXphNG03V3lFSm9kVW95dTJrMkZRLVd5VU13d3JPSDR2V2prZDdleGthY3ZmQy1LMk1Wb1VWODY2OUgxTVBHUzY5R3gyV3QzeF94TDhiUUU0NEt2Y2ljTlNoUy1nZGdhUlNJZ9IBswFBVV95cUxNVW1oRnU1VEN1LXpWc2VrZVhGYjdPLWJFbTYycXRINmVpTnJ4b1ROckUxMVRrTms1WjdwU2tyemJONmR6MHhEMDVETU5pNXVLdXphNG03V3lFSm9kVW95dTJrMkZRLVd5VU13d3JPSDR2V2prZDdleGthY3ZmQy1LMk1Wb1VWODY2OUgxTVBHUzY5R3gyV3QzeF94TDhiUUU0NEt2Y2ljTlNoUy1nZGdhUlNJZw?oc=5",
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": []
@@ -64305,6 +64406,22 @@
   ]
  },
  {
+  "person": "Somesh Singh",
+  "role": "CTO",
+  "company": "StarAgri",
+  "movement": "Appointment",
+  "role_group": "CTO",
+  "sector": "Corporate",
+  "region": "India",
+  "date": "2026-09-06",
+  "headline": "StarAgri appoints Somesh Singh as Chief Technology Officer",
+  "publisher": "AgroSpectrum India",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV1NldGJDRF9kOVNSY0dYYXRnbFluR0VobW1xWWpyZGlMOUFNUTM4Z2dETV8wck1WUVl3cldhRFY3Q3ZSNUFrdEFycnJPbjVneUxlaDc5SjBvWDZib01Mck81M083cjZsdWxXSmFWVXBsY1JlMjMxWWllZVBVbU0zaGIwUTVUTFNCOF9saHUyZ1h3VXNZQnhJcDBRMVZzRk81Uks0M19WSXQxQQ?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
   "person": "Sanjeev Kumar",
   "role": "MD",
   "company": "GNFC",
@@ -64321,22 +64438,6 @@
   "also_reported_by": [
    "scanx.trade"
   ]
- },
- {
-  "person": "Somesh Singh",
-  "role": "CTO",
-  "company": "StarAgri",
-  "movement": "Appointment",
-  "role_group": "CTO",
-  "sector": "Corporate",
-  "region": "India",
-  "date": "2026-09-06",
-  "headline": "StarAgri appoints Somesh Singh as Chief Technology Officer",
-  "publisher": "AgroSpectrum India",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV1NldGJDRF9kOVNSY0dYYXRnbFluR0VobW1xWWpyZGlMOUFNUTM4Z2dETV8wck1WUVl3cldhRFY3Q3ZSNUFrdEFycnJPbjVneUxlaDc5SjBvWDZib01Mck81M083cjZsdWxXSmFWVXBsY1JlMjMxWWllZVBVbU0zaGIwUTVUTFNCOF9saHUyZ1h3VXNZQnhJcDBRMVZzRk81Uks0M19WSXQxQQ?oc=5",
-  "moved_from": "",
-  "moved_from_source": "",
-  "also_reported_by": []
  },
  {
   "person": "Chris Bremer",
@@ -120457,6 +120558,22 @@
   "also_reported_by": []
  },
  {
+  "person": "Murshedul Kabir",
+  "role": "Deputy MD",
+  "company": "Janata Bank",
+  "movement": "Promotion",
+  "role_group": "MD",
+  "sector": "BFSI",
+  "region": "Global",
+  "date": "2020-10-07",
+  "headline": "Murshedul Kabir promoted to DMD of Janata Bank",
+  "publisher": "The Business Standard",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOWpyQ1pSZDNSZkl4VnBCejZKZFdzc2J1VmVCUWNCRmpsOEp1Tk11b3dpMTJpdFhySllMMDc5bVlJNlJaUVNTUWRvUk9qQlFtNXVnS3NlMEs3VzlWNDZTUXZfTko0UUJUY0htQ3lDbUh3LVF3bjlTUDJmY2lQQ01RYXJCV2JZMko3ODA2cUExdzg?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
   "person": "Ashwani Bhatia",
   "role": "MD",
   "company": "SBI",
@@ -120852,6 +120969,22 @@
   "headline": "OLX India appoints Sapna Arora as chief marketing officer",
   "publisher": "ET BrandEquity",
   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcHAwRURkVHdWNVo3WVp4NUgyZFp4QmU2S3VyX0VMZE5NOVBFeFpHNEFPcGNpYnZCajRmT3RkaS1qQ25yblFzdTl3cDdpZDE5eWI3by1XTGtMYkdaV1RBMERSWnpqaHZwRDVYNlhlUjJmRkl6M2NCZDR4MUtxN1BsS25mTzc3RDlWd1hQcm1oMWpYdkdueHMzNmg4NDZiMXVzYlNxTWhqWGdGQXdPc2FzQkdUZWpDWkJ2dzBWTGl0allWbmxaV0VIN2VJZlZpWDdyOU02edIB2gFBVV95cUxPeXEwdDZJRXN0YXVMVGQzTHdocC1hb2UwZnBmaDctN0JMS05wLVEtNHNDZHJZcjVyZFdTOE0wMVhCYkZUdk9oU2JsQnpBb0NucktEU0R1LVhaaGZJa0hlNHp6WGJGdE4wS1ZCX2FTTm5rUVFKTzhQbkhtSWE1TXA0NnlkLUdkblVuRDRvcjBBYjBaVlB0clhwTWV3MWxtcm9xX21mWldoUmFWZG5rRlZhNjFSRnYxZ08wQmdxekNfUFdPQ0VQX0hIX1hPU2V3emgxdkpSQlpFeFlTdw?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Sarada Kumar Hota",
+  "role": "MD",
+  "company": "National Housing Bank",
+  "movement": "Appointment",
+  "role_group": "MD",
+  "sector": "BFSI",
+  "region": "India",
+  "date": "2019-06-29",
+  "headline": "Sarada Kumar Hota appointed as National Housing Bank MD",
+  "publisher": "Elets BFSI",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYjM3LWdTMkM5SGpkT2NHUGhwX3J0VGVjQ0tvWWZzR3JTaGdXU0Q4c0JNVUlCRFZnckdqenRjamNZOEtYNTI2cWRZdFdTOHp4djg2R054elFCcDQ1enFTdFF1SENQWHFSZGtZUWpua0dobVROR1owYUR2MHc1NXFqWmF4NUpWMFFOQTRQczVR?oc=5",
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": []
