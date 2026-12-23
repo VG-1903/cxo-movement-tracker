@@ -1,5 +1,21 @@
 [
  {
+  "person": "Mark Bouw",
+  "role": "CFO",
+  "company": "Tissue Repair",
+  "movement": "Resignation",
+  "role_group": "CFO",
+  "sector": "Healthcare",
+  "region": "Global",
+  "date": "2026-12-23",
+  "headline": "Tissue Repair Limited CFO Mark Bouw Resigns Following Fractional Contract Termination",
+  "publisher": "Kalkine",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVmUtT1JGM2NHTTBqWlFTU0NqcVdWMm9TcGQwc0p6NEJVNjlKR19GeTk4TUl1NG1URHZfS2pHT21BaWZqUGRWY0Y0S202VS1BMjRGNHdQbU9VRVR0R3V5aV9PTVJ5a1dlbWtqNGdKeE1uUzN4U2lXc2xUU0lFSXUyRUdjV0JZdVk3bGkyOTVHQ19YTlQtMHpBRmJOd3JPZE1DYUY4UmMxeS01SXM1Q1RLLVd5NHRIWDQ1RXBVbTdRdFA4eWFlZkE?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
   "person": "Sudipto Sarkar",
   "role": "Director",
   "company": "IMS Noida",
@@ -527,7 +543,7 @@
  {
   "person": "Matt Gardner",
   "role": "CEO & Chairman",
-  "company": "Earned",
+  "company": "Earned Wealth",
   "movement": "Appointment",
   "role_group": "CEO",
   "sector": "Healthcare",
@@ -539,7 +555,8 @@
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": [
-   "citybiz"
+   "citybiz",
+   "FF News"
   ]
  },
  {
@@ -586,6 +603,70 @@
   "headline": "Citi appoints Kristin Faucher as managing director, brand and creative",
   "publisher": "Indian Television Dot Com",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMWhuaTJPZzFreHZibmNfR1EzbVpkZ0VYTHVTV29SQlRDbk82V3ZWbkk1MGRBNnFSY2VJcHlOTjFFSVZnRnU1OWx5OW5Sek5UMVl0QmpROUdCYVhDNWF1Yy0wY09abDNDZTVBYzFKdTRGbVVYWnhsNFJkb2xTNDFWVTY5aHFuM1NLU09tY0FHSHRoMDJNc21lemYyejQySklWbTVzX1dn?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Colin Orford",
+  "role": "Director",
+  "company": "Drug Development at LDN Pharma",
+  "movement": "Appointment",
+  "role_group": "Board & Directors",
+  "sector": "Pharma",
+  "region": "Global",
+  "date": "2026-12-22",
+  "headline": "Dr. Colin Orford Appointed Director of Drug Development at LDN Pharma",
+  "publisher": "https://hrtoday.in/",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbE5UTG01ckp5UzVobXloc0FQaHZheERQS3lFam1MU2Z6SEhWa2lPZGk2MUlJdFhXUjVsNm9waExOWF9MUjRVYmJfSWxXUWxuQmpraFdSMnRDVENjdlBDN1o1YzZ6ZVYzVk5Udm9VWlNsX1R1QkhDLXlFeTN2UlphOXQ5TUs3Y19LanJkSXpfeHo2UQ?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Anand Nambiar",
+  "role": "CEO",
+  "company": "Leia Inc",
+  "movement": "Appointment",
+  "role_group": "CEO",
+  "sector": "Pharma",
+  "region": "Global",
+  "date": "2026-12-22",
+  "headline": "Anand Nambiar Appointed Chief Executive Officer at Leia Inc.",
+  "publisher": "https://hrtoday.in/",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOR19mRkZNYmY3eU8xR1lPdXZWT21ONjRjZU5JUW4xU2hKMnU5ZGNmSVh1b0VEU3lIaE1zaXg3c2VLY3NUR2FxcjFVY25WSnpFMl9Dc3pmNjRKWFJJVFlwblhqZjZqV0FWQkRzSEVHYklfU0lBVUJ1b01nWFFPWTNvQXRXalh1UQ?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Abraham Aziegbe",
+  "role": "Executive Director",
+  "company": "Access Bank",
+  "movement": "Appointment",
+  "role_group": "Board & Directors",
+  "sector": "BFSI",
+  "region": "Global",
+  "date": "2026-12-22",
+  "headline": "Access Bank Appoints Abraham Aziegbe as Executive Director, Global Operations",
+  "publisher": "Techeconomy",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTUVUN0dFbzFENk5GRG9BWDQxWHBoSVZFR292LWFQTS0xSHV2WGllRHVreWxDX1hnUmFKSzlpazdJUVlYOXM4WFh5Y2p3N2xBMFp1c3JiUm1LNEhJLXRuZ2Q5NTVVM1FySlpQenNDQ3dxemg4QXprOUJ6N2tpLWFqU0VPeHBkNTlhZlNtQnBmWHZRbHhHMDJWX1F0emQ?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Erra Chandrasekhar",
+  "role": "Chairman",
+  "company": "Ponkal PACS",
+  "movement": "Appointment",
+  "role_group": "Chairman",
+  "sector": "Corporate",
+  "region": "India",
+  "date": "2026-12-22",
+  "headline": "Erra Chandrasekhar takes charge as Ponkal PACS Chairman",
+  "publisher": "The Hans India",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZnl5TEFhWldjQmJnYnhlVHRHVzNaeC1HZlpUQWhWXzVXSjJoVGV5cGVnbm1EQTdvVy1uaEI0b2RZUC1yOVl4MUlBZTJfWndNSkF3SmFwbzVZTGpkZGhBcDN2RFlTUnlvSU5FQ3V6LVBnWlRDQUNFUzJJbU1EZUpkYzhyekdud19CRnFRWG5tYVJ6X1IwUjNtUUZhODVjcmtXYnFvQw?oc=5",
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": []
@@ -739,6 +820,7 @@
    "Investing.com India",
    "StockTitan",
    "citybuzz -",
+   "https://hrtoday.in/",
    "TradingView"
   ]
  },
@@ -860,6 +942,8 @@
   "also_reported_by": [
    "citybiz",
    "Investing.com UK",
+   "https://hrtoday.in/",
+   "The Globe and Mail",
    "StockTitan"
   ]
  },
@@ -20647,7 +20731,9 @@
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONUtHTWtZbm1iSzV2VEdlZHVtVko3OExUZEhZV2sxVUpyVldueUQ4MER6Q3NCUnl1djRsdk1VVDFtblZMZFdGRXI2elFKOWVxWXB6XzdiZmJCRW55bmZxdWZFUWY1TFk5OUFZbG93MGZuZTFSaW1xaGlmd0UxcWJiYWxpM240NjZoV0VFT2xINS14TFQ0VndBWVpkQzZYdmNtUlVBVQ?oc=5",
   "moved_from": "",
   "moved_from_source": "",
-  "also_reported_by": []
+  "also_reported_by": [
+   "https://hrtoday.in/"
+  ]
  },
  {
   "person": "Kanchan Prasad",
@@ -121352,6 +121438,22 @@
   "also_reported_by": []
  },
  {
+  "person": "S.K. Majumdar",
+  "role": "Executive Director",
+  "company": "Canara Bank",
+  "movement": "Appointment",
+  "role_group": "Board & Directors",
+  "sector": "BFSI",
+  "region": "India",
+  "date": "2025-03-25",
+  "headline": "S.K. Majumdar Appointed as Canara Bank’s New Executive Director",
+  "publisher": "Elets BFSI",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNGQzMm5qYTIxdVN2Xy0xc203dE9mMjFHUHNJMV9uNlJoRk1hNjd4R1U2YTFRQXphclVCbUNtZ1RtOUdZbi1YYnBEaWRMTHNYT1lsWlhnNHhGeEFnRWVvdlF0RGlZUUtYWmZETmZSRFpUVmVnY1Bkc3ByNTFCcGNxYXkxdnBURUJfYmluOGRqOWROR0tQUGc?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
   "person": "Rajeev Jain",
   "role": "Vice Chairman",
   "company": "Bajaj Finance",
@@ -124192,6 +124294,22 @@
   "headline": "Shreehas Tambe appointed managing director and CEO of BBL",
   "publisher": "ET HealthWorld",
   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU2N2aHlwdV84b1hTdG95WnluTVNRdTkyQkx4dGZPeHUwUUF3WjNRYUhoVk1kS2J2RFgwRlRabzRuY2V1VDJ4ZS1sc3V2TWRRV29jWGdyWlFteDJPdVRJNE1xdDcxTzdTeXpEbXhfUXJoU2l0b2FtMGJzclVyUlNYYlFBazc2WHdhVE9jTGV6MHJIdGNLQ1JoWTdPNVMtNkdaMmdGV3VYc1FZMmdjR0dDd2paWGduQmFoS1JrWTdSY9IBxAFBVV95cUxOemhDVEpXU09Pcy1Sb2FxMkdkRXBXRTZRQ0p6NEM3MWtGWS1nNk80eGdURi00VDFLd3MxVG5oZUtUZ2l0X2l2WHdWUmQ4R0ZOTFgtVGlMQzZ4U3VyS0t4ckU3MGQweU9QX1BKRnVuRV9VOGw1cHc5MTNnQnlSSy1sMnNjUkpXVmstNkNGMVN4TXZ1UDYxWFZqdWJ2eDRJQXVQS1hDaEVnQ1BnLVE1dklSYzZnNFZ5WTBMdGpUTHVVQmlJRzh5?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Malladi Venkat",
+  "role": "Executive Director",
+  "company": "Central bank of India",
+  "movement": "Appointment",
+  "role_group": "Board & Directors",
+  "sector": "BFSI",
+  "region": "India",
+  "date": "2022-12-02",
+  "headline": "Central bank of India names Malladi Venkat as Executive Director",
+  "publisher": "Elets BFSI",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQzJBODYxRzhwRG5UXzNkVXJhWUREa2t0ODV6aDlvV2JUV1FLdE9wZGdNMHZQNThmZVlqWGVrMjVKU2xBbGxQSC1tWGZNbkY4SmRpdGRURkVRSk1BR0s5OXdHQ19PRGZRTHBxaDRQcXAwUS05dFZnZkpZVUdkUjhCUXFzV0UwTnlRdTVKVUVTNDdHaDZDNFRmZll3?oc=5",
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": []
