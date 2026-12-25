@@ -1,5 +1,55 @@
 [
  {
+  "person": "Olaide Adedokun",
+  "role": "Deputy Vice-Chancellor",
+  "company": "Trinity University Yaba",
+  "movement": "Appointment",
+  "role_group": "Academic Leadership",
+  "sector": "Education",
+  "region": "Global",
+  "date": "2026-12-25",
+  "headline": "Trinity University Yaba Appoints Olaide Adedokun as Deputy Vice-Chancellor",
+  "publisher": "Head Topics",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOODM3ak5VOHZzeWlHRktQMERNZjJWNnF2VnRIbVVCUlNtbmo1U2VTQXJTQlZyaVRjODVTV3hVMmVLaG9QaGRJZVFmYVRHa1JMTm5NNnoyYjFlanpkWk5iRVpwTmlITWlaaVltaGkzMlJhN0hWWFhmbWlZYndZX3FjbUg0SXlzbkhiRDNmSnNMSVBvNE1vOGdUZ3kySDlQRlE?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Akhil Prajapati",
+  "role": "MD & Chairman",
+  "company": "Patron Exim",
+  "movement": "Appointment",
+  "role_group": "MD",
+  "sector": "Corporate",
+  "region": "Global",
+  "date": "2026-12-25",
+  "headline": "Akhil Prajapati takes over as MD & Chairman of Patron Exim Ltd",
+  "publisher": "Whispers in the Corridors",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVllrZ2E0RThzMHI2elU5QXpSQWJWak1UazdJdlVYN1VYLUw5U3R0U1VOaVNERHJzUE9MSWpYTzV5Rkp4QkFIX2xEM0ZRYkhYZTBPaTl6ekRURVAzYWlzUlB5ck1YdGh0Z25XV3Jsa3k5TDRVNGtlWGk3cG9WcDItWldRd3I1XzFEOTdCV2FXOHBqZGNaRVd3ZDhELTM3OVVP?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Erez Israeli",
+  "role": "CEO",
+  "company": "Dr. Reddy's Laboratories",
+  "movement": "Resignation",
+  "role_group": "CEO",
+  "sector": "BFSI",
+  "region": "India",
+  "date": "2026-12-24",
+  "headline": "Dr. Reddy's Laboratories CEO Erez Israeli Resigns, Exit Set March 2027",
+  "publisher": "Multibagg AI",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNGVrd2p3TXRaQ0pGeldDeGxuaWhsaVlFWVZOaGdKVUFLMEVCcExUMUdUYVZZWUNEaExIdzZqdmJmd2l4Mk5kdmdtOXhrUk5HVTU5SjBSWjR6VkZZMGVwVzlJZkxQcW5PSTcxZm5vdzIyRlVJT2dUOTJ0LW5QOWRPZnlLTU4?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": [
+   "Business Upturn"
+  ]
+ },
+ {
   "person": "Nie Xiaogang",
   "role": "President",
   "company": "Guotai Haitong",
@@ -77,7 +127,9 @@
   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTWQxbXpYbUtmVzVQd1h5aVhFLUV5NGlrM2tUeHBCSFI3RTN5aTZNYjlrRWFSTjJOZW5GUFBFZEFCODFsdmNmb3F2OTl3OWMzTXRRRVVqMmhVSHpCeG43TTQtRzM0MlFLaGJnNGdqZy0wT1czTnpoT25KVm9ZNVdVbWpSd00wUmVndU1rYWdn?oc=5",
   "moved_from": "",
   "moved_from_source": "",
-  "also_reported_by": []
+  "also_reported_by": [
+   "The Nation Newspaper"
+  ]
  },
  {
   "person": "Rajesh Kumar Prasad",
@@ -111,24 +163,6 @@
   "moved_from_source": "",
   "also_reported_by": [
    "BusinessLine"
-  ]
- },
- {
-  "person": "Erez Israeli",
-  "role": "CEO",
-  "company": "Dr. Reddy's Laboratories",
-  "movement": "Resignation",
-  "role_group": "CEO",
-  "sector": "BFSI",
-  "region": "India",
-  "date": "2026-12-24",
-  "headline": "Dr. Reddy's Laboratories CEO Erez Israeli Resigns, Exit Set March 2027",
-  "publisher": "Multibagg AI",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNGVrd2p3TXRaQ0pGeldDeGxuaWhsaVlFWVZOaGdKVUFLMEVCcExUMUdUYVZZWUNEaExIdzZqdmJmd2l4Mk5kdmdtOXhrUk5HVTU5SjBSWjR6VkZZMGVwVzlJZkxQcW5PSTcxZm5vdzIyRlVJT2dUOTJ0LW5QOWRPZnlLTU4?oc=5",
-  "moved_from": "",
-  "moved_from_source": "",
-  "also_reported_by": [
-   "Business Upturn"
   ]
  },
  {
@@ -275,6 +309,7 @@
    "Adgully",
    "Free Press Journal",
    "Moneycontrol.com",
+   "People Matters - HR News",
    "Sahi",
    "Reuters",
    "Autocar Professional",
@@ -388,6 +423,7 @@
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": [
+   "Profit by Pakistan Today",
    "Bloom Pakistan"
   ]
  },
@@ -986,6 +1022,22 @@
   "headline": "Equirus appoints Shyam Gupta as Director",
   "publisher": "Exchange4Media",
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUHJndUpQTGVQLUZmWXB0bEQ4cXdqdExXX1dvWENDTXFaR091dU1QRlhlUDBlY2FXTTNNeUxoY1JsWTJzdGhGV01HTWZIS0Z1Z1JHSmhSSGVPV09VR0ZPckJ1ZHh2RUQzOHBmd0I2eVg0QjExX1Z4MGk1SmxLX0l4MjBEd3NwNkdrdm5SMkJUeWZzSVZzb01rQjlHVnIxNlJwOXp1Nzl4WQ?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Himanshu Shekhar",
+  "role": "Head",
+  "company": "Growth, E-commerce & Digital Marketing at Orient Electric",
+  "movement": "Appointment",
+  "role_group": "Business Heads",
+  "sector": "Corporate",
+  "region": "India",
+  "date": "2026-12-23",
+  "headline": "Himanshu Shekhar appointed Head of Growth, E-commerce & Digital Marketing at Orient Electric",
+  "publisher": "Exchange4Media",
+  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdjRZdHliemxSQmdWdUkwblliQy1WU1YxaXRpTFVuSG5ocVJlaXNFdGR0OG1hUDVwcXRxanNlYTBmRVZ4dmJVeUFMMHM3dE9OYjQyTlJQdzlBWm9SUkFxd3NuekFrSmxTaEhiNXFFbE5RaDVhbk9icHJQajloSGN0VzMycjJvYldleVIzSVZSMG5QYm1rVDlNQkM2bnFSM2N6eVpuZXhXLVRaWG5kUW9jaHozSVJBZ1NTYzVRQjFtSUkyVktuWHlWMEhhRmtDTThldjYyQXFQMm42VDNQT3YyWnVCdm1oYW55?oc=5",
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": []
@@ -68987,6 +69039,22 @@
   "also_reported_by": []
  },
  {
+  "person": "Himanshu Shekhar",
+  "role": "CEO",
+  "company": "SBC Tanzania",
+  "movement": "Appointment",
+  "role_group": "CEO",
+  "sector": "Healthcare",
+  "region": "Global",
+  "date": "2026-09-07",
+  "headline": "SBC Tanzania appoints Himanshu Shekhar as new CEO",
+  "publisher": "Food Business Middle East & Africa",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORHp0Z3hNTWtlc1d4cVp2eExVV2dNRjlKUlc2Q2RPSU1oSFdqd3lwTFdGdEZaamZEczVDVEdkdFhFZDljVVFrWWV4YVoxUWloRUVsYW5ueVNDM1p3WWJxNWVmVGRqRnpZUzVuUHhSTGNVR0NobDBJREs2anV3aDZDMDZvRnNFVGJST2c?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
   "person": "Thomas Omondi-Achola",
   "role": "Acting CEO",
   "company": "Centum",
@@ -69550,22 +69618,6 @@
   "headline": "Saluda Medical Appoints Mike Mathias as CEO, Replacing Barry Regan",
   "publisher": "Kalkine",
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUmgzR3Byd2RpdG5vWncyRDBmVGRoSElaM21UaEhXUVJTMlZ0clVEc21WNU1Udlp5T1hjTDY4WlJZWER4c2JubG04ZWNIV2JHRHZSbTlyd0ttbzNuc1k1QU9PNjZyVUZhcVlkdktzZUkteEpsaUFvSXBodHJ5N2hSeTlydHhZRlhGTVA0ZnI0dFc4VnljaElKdkE4NGFrc2tVaTF1dVhOclBPZWM?oc=5",
-  "moved_from": "",
-  "moved_from_source": "",
-  "also_reported_by": []
- },
- {
-  "person": "Himanshu Shekhar",
-  "role": "CEO",
-  "company": "SBC Tanzania",
-  "movement": "Appointment",
-  "role_group": "CEO",
-  "sector": "Healthcare",
-  "region": "Global",
-  "date": "2026-09-07",
-  "headline": "SBC Tanzania appoints Himanshu Shekhar as new CEO",
-  "publisher": "Food Business Middle East & Africa",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORHp0Z3hNTWtlc1d4cVp2eExVV2dNRjlKUlc2Q2RPSU1oSFdqd3lwTFdGdEZaamZEczVDVEdkdFhFZDljVVFrWWV4YVoxUWloRUVsYW5ueVNDM1p3WWJxNWVmVGRqRnpZUzVuUHhSTGNVR0NobDBJREs2anV3aDZDMDZvRnNFVGJST2c?oc=5",
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": []
