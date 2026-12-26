@@ -1,5 +1,21 @@
 [
  {
+  "person": "Ravi Ramnath",
+  "role": "CTO",
+  "company": "Aagna",
+  "movement": "Appointment",
+  "role_group": "CTO",
+  "sector": "Corporate",
+  "region": "Global",
+  "date": "2026-12-26",
+  "headline": "Ravi Ramnath Appointed Chief Technology Officer at Aagna",
+  "publisher": "https://hrtoday.in/",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOHZNcVZDU2p3ZTA2bTZGOFViNk84bTMxb3lQVHQweEIyY1VzRHRBVXpYUjFDUk8yZ203YjJmbTQ1X01YdVV0bFBoYU9mSzdnZ25GYWZGOFN0VnpocVp2NHd0LWh1LUNPbV8ycE1qS05NRWxLa2V2andOZng2bXlnYml3?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
   "person": "Olaide Adedokun",
   "role": "Deputy Vice-Chancellor",
   "company": "Trinity University Yaba",
@@ -514,6 +530,7 @@
    "Autocar India",
    "Rediff Money",
    "ET Auto",
+   "Howl.link",
    "Sahi"
   ]
  },
@@ -720,7 +737,8 @@
   "moved_from_source": "headline",
   "also_reported_by": [
    "Indian PSU",
-   "https://hrtoday.in/"
+   "https://hrtoday.in/",
+   "BusinessLine"
   ]
  },
  {
@@ -1238,6 +1256,55 @@
   "also_reported_by": []
  },
  {
+  "person": "DoPT Secretary Bhanu Pratap Sharma",
+  "role": "Chairman",
+  "company": "Bank Board Bureau",
+  "movement": "Appointment",
+  "role_group": "Chairman",
+  "sector": "BFSI",
+  "region": "India",
+  "date": "2026-12-23",
+  "headline": "Former DoPT Secretary Bhanu Pratap Sharma appointed as chairman of Bank Board Bureau",
+  "publisher": "Elets BFSI",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbWhGSkdBY2o4bVV3Y25XdEJoUTlEb3hEbHlGaTY1TlRRZzlMTlZSMHJtZ3FwblZZaWhpdGZic3k2Y2JTcVViSTYwbVhPcDdBbGFXYjFscUlQTk5mSm9pRnZ1dmp5VmVYUW1nUHlGSnpPMGNmdkpjUXFLLTJxel9uaFROdXdBalhPZ3Vxc0g5d2VMaWtxR2VJQ25JbGs1SWpZUHlwRGdsZUhfRThaOFdyQ2xoTQ?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": [],
+  "article_url": "https://bfsi.eletsonline.com/ormer-dopt-secretary-bhanu-pratap-sharma-appointed-as-chairman-of-bank-board-bureau/"
+ },
+ {
+  "person": "Selim Barkat",
+  "role": "Chairman",
+  "company": "Dhaka",
+  "movement": "Appointment",
+  "role_group": "Chairman",
+  "sector": "BFSI",
+  "region": "Global",
+  "date": "2026-12-23",
+  "headline": "Selim Barkat Named New Chairman of Dhaka Stock Exchange After Mominul Islam Resigns",
+  "publisher": "International Business Times",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5aT0xXYUwxZldRVHAtVmUtQVN2cVZkR1FGaVhuc3ZRSTA3S0dydVZNR0wxdDZ6TjUzYlVWRHdDSnZDTkFqaXo1RDM5azJLVVpLVTJCemF1LUdQbnBpLVlCaURPeWxlZVVvdDl5WFFaWWtmcE9QTkc4YS13?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Selim Barkat",
+  "role": "Chairman",
+  "company": "DSE",
+  "movement": "Appointment",
+  "role_group": "Chairman",
+  "sector": "BFSI",
+  "region": "India",
+  "date": "2026-12-22",
+  "headline": "Selim Barkat elected DSE chairman",
+  "publisher": "The Financial Express",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaXd6WlRicmVlaUVsTlZPSHJXN0pXM3ZlSm04WTF1dkVFVjBBc2dtT2JvNzNIdGFoRkVZMXpaeWR1R2hBYmFRRVhkUzZIcW1SSlJXWmtDSl9iamMzWUV4OEhhblcyVWF6VzFicEUzWm1qdmtIdVpIbktRM1hiREpMcjYxV05nQQ?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
   "person": "Sudipto Sarkar",
   "role": "Director",
   "company": "IMS Noida",
@@ -1417,22 +1484,6 @@
   "headline": "DSE chairman Mominul Islam resigns",
   "publisher": "The Business Standard",
   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMVIzNmxuWDNQVzNqR204cFBvYnp1cTlMcFdWa3VhWFZjaXVyYWZubEVycGtNalozYkp1Q1FqUTd1anVhZ1ZYczd5TUE5RnR5N3hYRjAtVTZWeDN5WjZrN20tUU9ROWp3S2tiaVpEWmVMQUM1ZVNQRWtuQ29QN1kwWVBpSGVnZk9t?oc=5",
-  "moved_from": "",
-  "moved_from_source": "",
-  "also_reported_by": []
- },
- {
-  "person": "Selim Barkat",
-  "role": "Chairman",
-  "company": "DSE",
-  "movement": "Appointment",
-  "role_group": "Chairman",
-  "sector": "BFSI",
-  "region": "India",
-  "date": "2026-12-22",
-  "headline": "Selim Barkat elected DSE chairman",
-  "publisher": "The Financial Express",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaXd6WlRicmVlaUVsTlZPSHJXN0pXM3ZlSm04WTF1dkVFVjBBc2dtT2JvNzNIdGFoRkVZMXpaeWR1R2hBYmFRRVhkUzZIcW1SSlJXWmtDSl9iamMzWUV4OEhhblcyVWF6VzFicEUzWm1qdmtIdVpIbktRM1hiREpMcjYxV05nQQ?oc=5",
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": []
