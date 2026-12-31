@@ -326,6 +326,22 @@
   "also_reported_by": []
  },
  {
+  "person": "Donald Morrish",
+  "role": "CEO",
+  "company": "St. John's Episcopal Hospital",
+  "movement": "Resignation",
+  "role_group": "CEO",
+  "sector": "Healthcare",
+  "region": "Global",
+  "date": "2026-12-30",
+  "headline": "St. John's Episcopal Hospital CEO Dr. Donald Morrish resigns amid probe",
+  "publisher": "ABC7 New York",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZHpodGNaT1RDVTZwTzByYXlvbExGSFpVMlNSSUQzNVBzeU00NTc5V0djTDNlWUViaGZmUllRdWR0aUR0WDFYN2YxSFBHZUI4UU5NWndEZ0tpR25icnQ4V0M1X2phbW9MYnNCTmVxeTROQUxheFNScGZhN3MzTW5FR2lHdGVSRXZzYlQ3Yk45X19mU29vOWFMUnhXNmZ6OFIzWEtFS9IBqgFBVV95cUxPWWZqUGF2Wl9wODYzTDV1U0hnN1IxTkdPVm12cERFbTJzSVdmc002TzEweFRXcEsyZTVEVjJIVGVmb1I4QVpNWDlTQ2ppS1FaTkFIMWRYV0wzMVI1bzQ3cFRCYjhyRmdrb0tfbHl1MFNmQjhtaWFCcDVhT1JFcU1yQUxHcTNISEwweDBZanA3WG1zSi1qMEVPTFFMT0FySExhb0ZMeHJpOVA1dw?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
   "person": "Jyotsna Suri",
   "role": "Vice President",
   "company": "Hotel Association of India",
@@ -1663,7 +1679,9 @@
   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOHZNcVZDU2p3ZTA2bTZGOFViNk84bTMxb3lQVHQweEIyY1VzRHRBVXpYUjFDUk8yZ203YjJmbTQ1X01YdVV0bFBoYU9mSzdnZ25GYWZGOFN0VnpocVp2NHd0LWh1LUNPbV8ycE1qS05NRWxLa2V2andOZng2bXlnYml3?oc=5",
   "moved_from": "",
   "moved_from_source": "",
-  "also_reported_by": []
+  "also_reported_by": [
+   "Inshorts"
+  ]
  },
  {
   "person": "Kiran Gupta",
