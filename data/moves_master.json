@@ -1,5 +1,85 @@
 [
  {
+  "person": "Michael Dehn",
+  "role": "CEO",
+  "company": "Total Metals",
+  "movement": "Appointment",
+  "role_group": "CEO",
+  "sector": "BFSI",
+  "region": "Global",
+  "date": "2027-01-01",
+  "headline": "Total Metals appoints Michael Dehn as CEO",
+  "publisher": "TradingView",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0U2LVUzN25EVmh4My1pSXVxSWpqbkxhdm5SUWRFZkVVWUk1MlVYMVVudjhrYkcxV3FVYmI5ZE4xSi1xTzFuYXpEYkc2cHhDMVUwNnpFeFhKTHItcGJwU0d0Z1VGOEVaYTk4M3pRWUpKX2haZWVUY2hDbExTcWUyUldJMm1IMzEzQXcwSXpsMjV2M3A4bkJRT0dWeThlYXI5RXd0ZUNJWQ?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Damodar Bhattad",
+  "role": "CFO",
+  "company": "BEL",
+  "movement": "Retirement",
+  "role_group": "CFO",
+  "sector": "BFSI",
+  "region": "Global",
+  "date": "2027-01-01",
+  "headline": "BEL CFO Damodar Bhattad Retires; Kasana Gets Additional Charge",
+  "publisher": "PSU Connect",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLTRBVnU5bFVBVzBDMHZDN0FTTzUzSGtBdXFIYkRQMHphdWNBSy1sVllsRzBSRjZvR2RsUllkaDlQN0RDZnNZMEhkQ255c2tyTWNBbEo3TEpuTWhYWnktUl96M2ZQU0lkRlJjZjBIMWhvejNya1pETm9CX2JVaVc1MTVLMkx2SFh0SGVwZndEOUhfb0plancxcWw4Y0hzZ2VqdnYxVQ?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "M K Rajesh",
+  "role": "Director",
+  "company": "CPCRI",
+  "movement": "Appointment",
+  "role_group": "Board & Directors",
+  "sector": "Education",
+  "region": "Global",
+  "date": "2027-01-01",
+  "headline": "Dr M K Rajesh appointed director of CPCRI",
+  "publisher": "Udayavani",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeC1TbDVubXBvS1dHZGE5QUtwUk80c3V6aW9fT25CVUl0V3VNRHM0Y0dfYURoSElhTmJmRDdKcFR0T3RBUTNpZVJoRXNLMndZSTFjQW5KbmFTd0lUXzRpUEpkNm53ejdBWFJMd2NlcFdUWG1QVUlxbkhNbjBtUkpuMmk1ZldoRWNDMkxQTUVESVE1QQ?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Rajesh Khanna",
+  "role": "Global CEO",
+  "company": "XTGlobal Infotech",
+  "movement": "Appointment",
+  "role_group": "CEO",
+  "sector": "Healthcare",
+  "region": "India",
+  "date": "2027-01-01",
+  "headline": "XTGlobal Infotech appoints Rajesh Khanna as Global CEO of US subsidiary",
+  "publisher": "scanx.trade",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcllfcExZUjlKZEZUSUpPR2pNcE5wYVZlS3V4dEhoaG1BMUFSY0Yxa1BxeTV4Nzc3bFJjWDFIYmE2U1gzM05Pc3Y0OTdQVjhweVdJWERZeVBEWXdNZkE0ZDFfZjhibzZWeXhhemZOclBuRzJ4azU0ZjQtVF80MG5pQTB3NEhvSzJuRnlUeWR3bjFWQUpHM1psTW41MllrZlgyTGtZVGgycVBjb2EzeXEwYXg3S2Rqa3ppRUUwMldkZw?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Virendra Malik",
+  "role": "CFO",
+  "company": "NTPC",
+  "movement": "Appointment",
+  "role_group": "CFO",
+  "sector": "Corporate",
+  "region": "Global",
+  "date": "2027-01-01",
+  "headline": "NTPC names Virendra Malik CFO from January 2027",
+  "publisher": "NewsIP",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE96X1dzSzk2YnVpWmVNWGZXdU0zdVpZYXp1NUtPaTV0Nm1WRDE1Y2d6aFdNTlhyTDE4ZnItZjZSOUxnRlViYVRJLXZYT1VmUGRwSTIzdmVjcjNacGZMRFplUHdRZ2VfaFAtZnQwQUtrdnNSNTJSbDRJWg?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
   "person": "Shashidhar SK",
   "role": "CFO",
   "company": "AXISCADES Technologies Reconstitutes Risk Committee As",
@@ -477,6 +557,54 @@
   "headline": "SC Sharma takes charge as Delimit panel chairman",
   "publisher": "The Hans India",
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMDhQRDFwalY2eDlISFZNcWxtckVtSE1MYXV6NTJ6T3FaNThrMXJqWElSRENNWWpTWmgzaHFDMDBwQndCdDFTN0k2aENrY3FseGJ5cVhidmtPS1lMdzF4dG4xRUlWRHBUZWxHT2I2MDMteW5aNjhHUVp3Z2wxWTFpUVlnckVlZGx1ZEpUTHN4Z1dMVzMxSVdzRUQzaXZkalNQR0lhcVc5SEY4cGPSAbABQVVfeXFMTktpYUpVQUJvRy1HX3c4U3I0RlhTbWswSnRhbjFZV0pIaHpVWlFlcDdpQWM5cW92SWRDVzVTVzA2ek1rdjMzLXM4N1pkdHhaT0xaaG5iaU9OUWpoOTNCaEdFWHNzbFZ3YnRpcFJvQmp2NC1kMXlNaU53M3F1U0NKY2tEbUl1Q2FpNXhHbWRwX1RLYUgyNmhMbVZiSjdOekZueDVrRE44dDhzTTZxU3p4TW0?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Alok Pandey",
+  "role": "CFO",
+  "company": "La Opala RG",
+  "movement": "Retirement",
+  "role_group": "CFO",
+  "sector": "BFSI",
+  "region": "India",
+  "date": "2026-12-31",
+  "headline": "La Opala RG CFO Alok Pandey retires effective Dec 31, 2026",
+  "publisher": "scanx.trade",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWGtwdnRWT1hKdHQ3dFg2VlZIUTY3UzRHdmJkOHdIVy1LckVwRE5OM0dkU09hWjRvRUlMQU03RG9iUnQ3TkUzaFg1TTI2YzFpejlzRDFRUDlxVC1jNkpDUE5DVFVKMFA0b2J5Y2M1WGpFSXpXV29YZzR5RU52S0JQYXZHMFd4dzE3UWc3Q3pMLXBWdllqRGQ1b0NXbC1SeEVucTMzYWFUUEgzbmpjWHc4TnlMRGs?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Tamara Schulz Interim",
+  "role": "CFO",
+  "company": "Circle",
+  "movement": "Appointment",
+  "role_group": "CFO",
+  "sector": "BFSI",
+  "region": "Global",
+  "date": "2026-12-31",
+  "headline": "Circle Names Tamara Schulz Interim CFO After Fox-Geen Resigns",
+  "publisher": "TipRanks",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUEtMcFYybEZiUzdHZXdUR0tPSVhhSGdCNnU0a2RZek5jLUtXa092dkN2S1UxWHdsOUMycnZ5NVBBU1djTUNzU0dXN1FXNmpjNF9IYnFRRE1ZWUllVVFvVE9NMWtTUlJPZWVlcnNqbE5HYXdtU2dvQmhzWEhRUktPSjVoenZkSjhxdXlQTnVGRXhONGJuWmoxWXdvSDRidUo3eU95cTBOX2dHQ0tQamU3Yy13UQ?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Yoon Young-mi",
+  "role": "President",
+  "company": "Korea Consumer Agency",
+  "movement": "Appointment",
+  "role_group": "President",
+  "sector": "Pharma",
+  "region": "Global",
+  "date": "2026-12-31",
+  "headline": "Yoon Young-mi appointed president of Korea Consumer Agency",
+  "publisher": "Chosunbiz",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzSW9HZU9KeEtzWERpV0xSVVoxUFFRMXdpSy14Q2lDRU90Mm5fT3lPN1ZvNnIwYUFxWllXNW9WcUpNaXU5dVBIVWJ1SmxRUzVJb2FsTWpsSXBERU1nTVQzd1Y4QW5yak1EUkFQcUlWb3JHZU1oVnJmM3lGSmdnN0HSAZMBQVVfeXFMTWhSOEg1aE5EWG1CdkNZNjlZUlE4Z1Q3YXpRM2pFcS1sRE5taTE4MjV3U0FsbVkwSU9hY0VQYkRVeU9pa0kzSkdaSnZ0VzF1djlBR1N1ZnFQczRaNUYtRVFvOGEwR0syMkxJS2RlRDZIMVdqNFVzbFJ1bFJoQkZxRTAtbllURGZnekNjeXY4bFBwM3BV?oc=5",
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": []
@@ -1503,6 +1631,22 @@
   "headline": "Edible Garden appoints Jon Gutoski CFO, succeeding Kostas Dafoulas",
   "publisher": "scanx.trade",
   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOWFHdmd0SEdvdXRVbG1iLVNHSi1xdGd2eFdvc3gycjBBcHdDcWxGWFcyVE56NDZWbGtvTGw4NkpTQUNiSGNaTF9sVzZsblFzQkJ2RFI3N2F6cF9tcnFrWW9sVFVGek5tRkk3d3hfSEI1X1RtVmoxSTJoWURyRXZjLXNQLWtRTGRhUk5CN1p0XzBoNlIxUUx5cElwN3NjSkpvelQybkhNVkZLQUowMXg1ejV5OUVyLWZaVnlHWmllU1AxTGJ5dkE?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Shai Shahar",
+  "role": "CFO",
+  "company": "Velo3D",
+  "movement": "Appointment",
+  "role_group": "CFO",
+  "sector": "BFSI",
+  "region": "Global",
+  "date": "2026-12-29",
+  "headline": "Velo3D Appoints Shai Shahar as Chief Financial Officer",
+  "publisher": "PR Newswire",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTFRMbkQ3ajBBTGQzUWlfSkhxSzhQQ0NCRFlpSnUxTmlWYlFCWVYtRWxBYjdtVHhJWGhVRFItQ2FmWngwOTNCTnVkZ0psVXlQeHBlVTBfQ0VERkhkX2xvQ3U0U21ibFhVMURYQzVsa3o0aklicjR6YnF4NUk4aHJWQzhqQWgwN2JsOHRKeUVPc2hlTG42WHh0RFhxYTF0cThUTEw4X1M3VGVCS3VOcGVv?oc=5",
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": []
@@ -9763,6 +9907,22 @@
   "headline": "Tavexia Lifecare appoints Chirag Dedhia as MD, Dhrumil Shah as CFO",
   "publisher": "scanx.trade",
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTmNUSXFQckZOWk5ueUphdGZzZXoxTnpFTmxOVHpCUHlXZ044cXZMWHRudThuM2pUV3VKaElteWtSa2FXXzk2OWZUT21VVlpXd3JkS0h2cGdpUU5USlRDbXBnWTQ4c1M3dkZlVlZpZkYxTi14cmZXODZNYUlzRlR3U2hpMXJmZFFYLUwxTThKeXdVX05KZks5TUIwc1hIQVI5WFVxRGgwNjd1bkxvUGc3a25WSzhoR1U?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Suketu Kumar",
+  "role": "CFO",
+  "company": "InSolare Energy",
+  "movement": "Appointment",
+  "role_group": "CFO",
+  "sector": "Corporate",
+  "region": "Global",
+  "date": "2026-12-14",
+  "headline": "InSolare Energy Appoints Suketu Kumar as CFO",
+  "publisher": "https://www.mvapulse.com/",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1wZ1kxQ3hUSFhYc2RBdk9oMHVkTUJkRndBS2V5NDBYaTd0SkY5bTBGTXJrUWZkc3dsZjR2NUM3Y3htV0NjV1czSmZBSnNvSDZTMDAxT241X3B0RGtYd0NDY19JV21KMlBLbVd2U3FQZm1waWdBTERJcEJR?oc=5",
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": []
@@ -25550,6 +25710,24 @@
   "also_reported_by": []
  },
  {
+  "person": "Thomas Warsop",
+  "role": "CEO",
+  "company": "Brightstar Lottery",
+  "movement": "Appointment",
+  "role_group": "CEO",
+  "sector": "BFSI",
+  "region": "Global",
+  "date": "2026-11-19",
+  "headline": "Brightstar Lottery Names Thomas Warsop CEO as Vince Sadusky Retires",
+  "publisher": "Gambling News",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVjlhWUVKQkJXVm15XzBaVjEyZTBvSEZKc3BmeVNRMVJBSzhwSURkWmdFc01fa3pxQXBzQVhiSEZURlluOFZrSnptSFRvWEhCdXJJX1dYYWN5MkcwSEMzRkxlaV9kNmxiUXhxS2F4a2p6SmducWw0aEM5ZkxDSEdsNWlvSWozRVJVT2RyTXNqRW9ybVJXUlZwRkY4RzN5bUtEN3RjZg?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": [
+   "NEXT.io"
+  ]
+ },
+ {
   "person": "Akhil Chaturvedi",
   "role": "CEO",
   "company": "ASK Asset Management Company",
@@ -25828,22 +26006,6 @@
    "Elets BFSI"
   ],
   "article_url": "https://bfsi.eletsonline.com/fidelity-bank-names-stanley-amuchie-md-and-ceo-from-january-2027/"
- },
- {
-  "person": "Thomas Warsop",
-  "role": "CEO",
-  "company": "Brightstar Lottery",
-  "movement": "Appointment",
-  "role_group": "CEO",
-  "sector": "BFSI",
-  "region": "Global",
-  "date": "2026-11-19",
-  "headline": "Brightstar Lottery Names Thomas Warsop CEO as Vince Sadusky Retires",
-  "publisher": "Gambling News",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVjlhWUVKQkJXVm15XzBaVjEyZTBvSEZKc3BmeVNRMVJBSzhwSURkWmdFc01fa3pxQXBzQVhiSEZURlluOFZrSnptSFRvWEhCdXJJX1dYYWN5MkcwSEMzRkxlaV9kNmxiUXhxS2F4a2p6SmducWw0aEM5ZkxDSEdsNWlvSWozRVJVT2RyTXNqRW9ybVJXUlZwRkY4RzN5bUtEN3RjZg?oc=5",
-  "moved_from": "",
-  "moved_from_source": "",
-  "also_reported_by": []
  },
  {
   "person": "Beate Brunow",
@@ -29795,24 +29957,6 @@
   "also_reported_by": []
  },
  {
-  "person": "Akhilendra Kumar",
-  "role": "CEO",
-  "company": "Unacademy",
-  "movement": "Appointment",
-  "role_group": "CEO",
-  "sector": "Education",
-  "region": "India",
-  "date": "2026-11-11",
-  "headline": "Unacademy Appoints Akhilendra Kumar CEO As Gaurav Munjal Moves To Executive Chairman",
-  "publisher": "BW Businessworld",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYld5ZXpYLU5KWnhtNFotUTFkQ0s2NDJvZlU4alAtcTNBS3RZbmNBMlZQaHY2My1UaWhGdS1FdWtHLUtDZXNrQ2oxZTNVNnIzVXhZTzlWTDRSb3hLRVA4eWtsbmJtWTF6T2VRcHdiVGJvcS1YNGoxbXBQRTdGTTFJT1FOdFNaZ2Y4a0hEMXpvRXJrYWRVTGpzZ3B3Y0ZYV3ZQNVFneEVkV2hjVV9XUEZwUlVteGRBM1ByYllnWHFHNzFfRy1rM2Y0?oc=5",
-  "moved_from": "",
-  "moved_from_source": "",
-  "also_reported_by": [
-   "CIOL"
-  ]
- },
- {
   "person": "S Sambath Kumar",
   "role": "CEO",
   "company": "Bondbazaar",
@@ -29830,6 +29974,24 @@
    "Livemint",
    "Exchange4Media",
    "Free Press Journal"
+  ]
+ },
+ {
+  "person": "Akhilendra Kumar",
+  "role": "CEO",
+  "company": "Unacademy",
+  "movement": "Appointment",
+  "role_group": "CEO",
+  "sector": "Education",
+  "region": "India",
+  "date": "2026-11-11",
+  "headline": "Unacademy Appoints Akhilendra Kumar CEO As Gaurav Munjal Moves To Executive Chairman",
+  "publisher": "BW Businessworld",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYld5ZXpYLU5KWnhtNFotUTFkQ0s2NDJvZlU4alAtcTNBS3RZbmNBMlZQaHY2My1UaWhGdS1FdWtHLUtDZXNrQ2oxZTNVNnIzVXhZTzlWTDRSb3hLRVA4eWtsbmJtWTF6T2VRcHdiVGJvcS1YNGoxbXBQRTdGTTFJT1FOdFNaZ2Y4a0hEMXpvRXJrYWRVTGpzZ3B3Y0ZYV3ZQNVFneEVkV2hjVV9XUEZwUlVteGRBM1ByYllnWHFHNzFfRy1rM2Y0?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": [
+   "CIOL"
   ]
  },
  {
@@ -41271,22 +41433,6 @@
   "also_reported_by": []
  },
  {
-  "person": "Ravi Kumar",
-  "role": "CFO",
-  "company": "Cellecor Gadgets",
-  "movement": "Appointment",
-  "role_group": "CFO",
-  "sector": "BFSI",
-  "region": "India",
-  "date": "2026-10-22",
-  "headline": "Cellecor Gadgets appoints Ravi Kumar as CFO to strengthen financial leadership",
-  "publisher": "Indian Television Dot Com",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSlBUXzJhYXMtYm8wQXhKX2sxQklaOWtXbFcyRHA5UEhOaW03eXBZWHU3V2VndlF5MUhwYlhzekF2aFd3RW9SMUNkWW1VdkpHNGRNemlZdTNQUWp2bkRXdERjd1hhMkZUcnBIMmdIZXpCNHN4enp4UmNCTnlLb2ZFSFB1R1RGTHliQXRMU2w3VVJuWGN4NmkxQjZQb0RLellvTVhRYmtXMklhbTJEMVg3LWdR?oc=5",
-  "moved_from": "",
-  "moved_from_source": "",
-  "also_reported_by": []
- },
- {
   "person": "SUNIL KUMAR",
   "role": "Chairman",
   "company": "ONGC",
@@ -41326,6 +41472,22 @@
   "headline": "ONGC Leadership Update: Sunil Kumar Appointed Next Chairman for Three-Year Tenure",
   "publisher": "Indian Masterminds",
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUDNFdDhnY0lVUGNRMVNQeDdUWVhqYllTV2c5OVRnYU9HSkJibUpEMmV2SzF4MXhvYWhFQm5Lb0ZWeUt1MUR5TVFjalJkYjVja2ROQ0J1d2ctZm85a2Q5anotQ3N4N0pUZ1Y5dWF1ajhpZFlqa3h1LXl2Z1RmVml6VFNmX0NkMFMyTk9YOUhoakxxWFVRbjZnM19kc0lrc0ctbUE?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Ravi Kumar",
+  "role": "CFO",
+  "company": "Cellecor Gadgets",
+  "movement": "Appointment",
+  "role_group": "CFO",
+  "sector": "BFSI",
+  "region": "India",
+  "date": "2026-10-22",
+  "headline": "Cellecor Gadgets appoints Ravi Kumar as CFO to strengthen financial leadership",
+  "publisher": "Indian Television Dot Com",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSlBUXzJhYXMtYm8wQXhKX2sxQklaOWtXbFcyRHA5UEhOaW03eXBZWHU3V2VndlF5MUhwYlhzekF2aFd3RW9SMUNkWW1VdkpHNGRNemlZdTNQUWp2bkRXdERjd1hhMkZUcnBIMmdIZXpCNHN4enp4UmNCTnlLb2ZFSFB1R1RGTHliQXRMU2w3VVJuWGN4NmkxQjZQb0RLellvTVhRYmtXMklhbTJEMVg3LWdR?oc=5",
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": []
@@ -54783,33 +54945,17 @@
   "also_reported_by": []
  },
  {
-  "person": "Ahsanur Rahman",
-  "role": "CEO",
-  "company": "Dhaka Bank Securities",
-  "movement": "Appointment",
-  "role_group": "CEO",
-  "sector": "BFSI",
-  "region": "Global",
-  "date": "2026-10-02",
-  "headline": "Ahsanur Rahman appointed CEO of Dhaka Bank Securities",
-  "publisher": "The Bangladesh Today",
-  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtYlJGcXY2LWp4V3VpSkplTVVPdUNTc3BFcDU3QTJVZkpIaHdVdWZJSWZFb0ZieDgyRXliTU1XWktYNmFaQVJMTzl3dDVoeVE3?oc=5",
-  "moved_from": "",
-  "moved_from_source": "",
-  "also_reported_by": []
- },
- {
   "person": "Shashank Kumar",
-  "role": "CFO",
-  "company": "InSolare Energy",
+  "role": "Director",
+  "company": "Alila Fort Bishangarh Jaipur",
   "movement": "Promotion",
-  "role_group": "CFO",
+  "role_group": "Board & Directors",
   "sector": "Corporate",
   "region": "India",
   "date": "2026-10-02",
-  "headline": "InSolare Energy Appoints Suketu Kumar as CFO",
-  "publisher": "https://www.mvapulse.com/",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1wZ1kxQ3hUSFhYc2RBdk9oMHVkTUJkRndBS2V5NDBYaTd0SkY5bTBGTXJrUWZkc3dsZjR2NUM3Y3htV0NjV1czSmZBSnNvSDZTMDAxT241X3B0RGtYd0NDY19JV21KMlBLbVd2U3FQZm1waWdBTERJcEJR?oc=5",
+  "headline": "Alila Fort Bishangarh Jaipur appoints Sumeet Kumar as director of operations",
+  "publisher": "ET HospitalityWorld",
+  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSDNHY1VNRWI1TUw0YU9aNXlvSmpheXc0STFKMWJkcENNd2xMY0NtOWNpZkkxQzJ5eTU2QUxNTlYzWFNwWVlqZTVZTkZWRlhDQXJVSU1EeFVvV3R0emNYS2REdHdrM25uR3JFRUNuM0gtOFlMT2JOUVhDQVUtRmd5MDg4T3NnYlNOa3U4NkdScGFMT05CQ2tlQmdaaFFydFItN04yOEFqSFE0Y2hDVjMwX0NaU1ZRcjZPWGdwZDhsdUVXRnFGVl9tVXZnNmlnV29vTHgyb2l4anV0T2tzeXV1a3BUTlRPQdIB5gFBVV95cUxOSDNHY1VNRWI1TUw0YU9aNXlvSmpheXc0STFKMWJkcENNd2xMY0NtOWNpZkkxQzJ5eTU2QUxNTlYzWFNwWVlqZTVZTkZWRlhDQXJVSU1EeFVvV3R0emNYS2REdHdrM25uR3JFRUNuM0gtOFlMT2JOUVhDQVUtRmd5MDg4T3NnYlNOa3U4NkdScGFMT05CQ2tlQmdaaFFydFItN04yOEFqSFE0Y2hDVjMwX0NaU1ZRcjZPWGdwZDhsdUVXRnFGVl9tVXZnNmlnV29vTHgyb2l4anV0T2tzeXV1a3BUTlRPQQ?oc=5",
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": [
@@ -54844,6 +54990,22 @@
    "scanx.trade",
    "Elets eGov"
   ]
+ },
+ {
+  "person": "Ahsanur Rahman",
+  "role": "CEO",
+  "company": "Dhaka Bank Securities",
+  "movement": "Appointment",
+  "role_group": "CEO",
+  "sector": "BFSI",
+  "region": "Global",
+  "date": "2026-10-02",
+  "headline": "Ahsanur Rahman appointed CEO of Dhaka Bank Securities",
+  "publisher": "The Bangladesh Today",
+  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtYlJGcXY2LWp4V3VpSkplTVVPdUNTc3BFcDU3QTJVZkpIaHdVdWZJSWZFb0ZieDgyRXliTU1XWktYNmFaQVJMTzl3dDVoeVE3?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
  },
  {
   "person": "Anup Bagchi",
@@ -55462,6 +55624,22 @@
   "also_reported_by": []
  },
  {
+  "person": "Anup Kumar Saha",
+  "role": "CEO",
+  "company": "MD &",
+  "movement": "Appointment",
+  "role_group": "CEO",
+  "sector": "BFSI",
+  "region": "India",
+  "date": "2026-10-01",
+  "headline": "Kotak Mahindra Bank Says RBI Approves Appointment Of Anup Kumar Saha As MD & CEO",
+  "publisher": "TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQekdINkRYdFNxX21jSUQ0Ym13d3V3SW5QQ0pnZVNvLUVKUWxCT0RRbWlybXhWbUZ5eWM5LXBPVkJJbmNSOC1BR2VoWFh3ZGxjVDhZc1hvc29aM3ZYYWlQdm93Ym5wOVZtYUdMMUhMM002Y2l2emFFUjE5VFNGUURZa1VOUms5T2NSZWdqQjRYRVIxMVJOQWtwbVdnQ0RLdFJfbkNJZFMwbGVYeml2cHhxU0k3SlpPR3NVbGZ4bjlyaEUzOG5fd3d1M3FnQzFvZ1ZBNHlmOUZfQnhOcHQzWFdpbDNn?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
   "person": "Thomas A. Fanning",
   "role": "Chancellor",
   "company": "University System of Georgia",
@@ -55643,22 +55821,6 @@
   "also_reported_by": [
    "Hospitality Net"
   ]
- },
- {
-  "person": "Anup Kumar Saha",
-  "role": "CEO",
-  "company": "MD &",
-  "movement": "Appointment",
-  "role_group": "CEO",
-  "sector": "BFSI",
-  "region": "India",
-  "date": "2026-10-01",
-  "headline": "Kotak Mahindra Bank Says RBI Approves Appointment Of Anup Kumar Saha As MD & CEO",
-  "publisher": "TradingView",
-  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQekdINkRYdFNxX21jSUQ0Ym13d3V3SW5QQ0pnZVNvLUVKUWxCT0RRbWlybXhWbUZ5eWM5LXBPVkJJbmNSOC1BR2VoWFh3ZGxjVDhZc1hvc29aM3ZYYWlQdm93Ym5wOVZtYUdMMUhMM002Y2l2emFFUjE5VFNGUURZa1VOUms5T2NSZWdqQjRYRVIxMVJOQWtwbVdnQ0RLdFJfbkNJZFMwbGVYeml2cHhxU0k3SlpPR3NVbGZ4bjlyaEUzOG5fd3d1M3FnQzFvZ1ZBNHlmOUZfQnhOcHQzWFdpbDNn?oc=5",
-  "moved_from": "",
-  "moved_from_source": "",
-  "also_reported_by": []
  },
  {
   "person": "Navanit Narayan",
@@ -68646,22 +68808,6 @@
   ]
  },
  {
-  "person": "Satendra Singh",
-  "role": "CEO",
-  "company": "Amber Group’s Electronics Division",
-  "movement": "Appointment",
-  "role_group": "CEO",
-  "sector": "Corporate",
-  "region": "India",
-  "date": "2026-09-12",
-  "headline": "Satendra Singh takes charge as CEO of Amber Group’s Electronics Division",
-  "publisher": "Exchange4Media",
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPR0NZcFo0UE8tU3RvcFUyU2swb3BfRVI4OXRVdXc3TWdBMUFadEpmc0dqVXB3WTVZbGRyQjJEZUcxMW93dlZQTnRxMXc2eWxVOHpMM1BQYmZiVmRxUVRFY0p0WTFocGJmb2NoVFBaak9mRVM3MGRyX0xlVHlRS3ZEOUU1dktneDc1Rk1NbzNFNkFSMHhtczZOdUtwanBKR0Q3SkhqMkpPZ2JLa0RmcTB0eW4yU0pTQ0dPSWRUcWdqZHk3WlVpTFZYb19LREZ6dWRn?oc=5",
-  "moved_from": "",
-  "moved_from_source": "",
-  "also_reported_by": []
- },
- {
   "person": "Sunil Kumar",
   "role": "COO",
   "company": "Jubilant HollisterStier Allergy",
@@ -68673,6 +68819,22 @@
   "headline": "Sunil Kumar elevated to COO at Jubilant HollisterStier Allergy",
   "publisher": "Indian Pharma Post",
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVW1oRnU1VEN1LXpWc2VrZVhGYjdPLWJFbTYycXRINmVpTnJ4b1ROckUxMVRrTms1WjdwU2tyemJONmR6MHhEMDVETU5pNXVLdXphNG03V3lFSm9kVW95dTJrMkZRLVd5VU13d3JPSDR2V2prZDdleGthY3ZmQy1LMk1Wb1VWODY2OUgxTVBHUzY5R3gyV3QzeF94TDhiUUU0NEt2Y2ljTlNoUy1nZGdhUlNJZ9IBswFBVV95cUxNVW1oRnU1VEN1LXpWc2VrZVhGYjdPLWJFbTYycXRINmVpTnJ4b1ROckUxMVRrTms1WjdwU2tyemJONmR6MHhEMDVETU5pNXVLdXphNG03V3lFSm9kVW95dTJrMkZRLVd5VU13d3JPSDR2V2prZDdleGthY3ZmQy1LMk1Wb1VWODY2OUgxTVBHUzY5R3gyV3QzeF94TDhiUUU0NEt2Y2ljTlNoUy1nZGdhUlNJZw?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Satendra Singh",
+  "role": "CEO",
+  "company": "Amber Group’s Electronics Division",
+  "movement": "Appointment",
+  "role_group": "CEO",
+  "sector": "Corporate",
+  "region": "India",
+  "date": "2026-09-12",
+  "headline": "Satendra Singh takes charge as CEO of Amber Group’s Electronics Division",
+  "publisher": "Exchange4Media",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPR0NZcFo0UE8tU3RvcFUyU2swb3BfRVI4OXRVdXc3TWdBMUFadEpmc0dqVXB3WTVZbGRyQjJEZUcxMW93dlZQTnRxMXc2eWxVOHpMM1BQYmZiVmRxUVRFY0p0WTFocGJmb2NoVFBaak9mRVM3MGRyX0xlVHlRS3ZEOUU1dktneDc1Rk1NbzNFNkFSMHhtczZOdUtwanBKR0Q3SkhqMkpPZ2JLa0RmcTB0eW4yU0pTQ0dPSWRUcWdqZHk3WlVpTFZYb19LREZ6dWRn?oc=5",
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": []
@@ -73213,22 +73375,6 @@
   "also_reported_by": []
  },
  {
-  "person": "Somesh Singh",
-  "role": "CTO",
-  "company": "StarAgri",
-  "movement": "Appointment",
-  "role_group": "CTO",
-  "sector": "Corporate",
-  "region": "India",
-  "date": "2026-09-06",
-  "headline": "StarAgri appoints Somesh Singh as Chief Technology Officer",
-  "publisher": "AgroSpectrum India",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV1NldGJDRF9kOVNSY0dYYXRnbFluR0VobW1xWWpyZGlMOUFNUTM4Z2dETV8wck1WUVl3cldhRFY3Q3ZSNUFrdEFycnJPbjVneUxlaDc5SjBvWDZib01Mck81M083cjZsdWxXSmFWVXBsY1JlMjMxWWllZVBVbU0zaGIwUTVUTFNCOF9saHUyZ1h3VXNZQnhJcDBRMVZzRk81Uks0M19WSXQxQQ?oc=5",
-  "moved_from": "",
-  "moved_from_source": "",
-  "also_reported_by": []
- },
- {
   "person": "Sanjeev Kumar",
   "role": "MD",
   "company": "GNFC",
@@ -73245,6 +73391,22 @@
   "also_reported_by": [
    "scanx.trade"
   ]
+ },
+ {
+  "person": "Somesh Singh",
+  "role": "CTO",
+  "company": "StarAgri",
+  "movement": "Appointment",
+  "role_group": "CTO",
+  "sector": "Corporate",
+  "region": "India",
+  "date": "2026-09-06",
+  "headline": "StarAgri appoints Somesh Singh as Chief Technology Officer",
+  "publisher": "AgroSpectrum India",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV1NldGJDRF9kOVNSY0dYYXRnbFluR0VobW1xWWpyZGlMOUFNUTM4Z2dETV8wck1WUVl3cldhRFY3Q3ZSNUFrdEFycnJPbjVneUxlaDc5SjBvWDZib01Mck81M083cjZsdWxXSmFWVXBsY1JlMjMxWWllZVBVbU0zaGIwUTVUTFNCOF9saHUyZ1h3VXNZQnhJcDBRMVZzRk81Uks0M19WSXQxQQ?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
  },
  {
   "person": "Chris Bremer",
@@ -74362,6 +74524,22 @@
   "also_reported_by": []
  },
  {
+  "person": "Sumit Kumar",
+  "role": "CTO",
+  "company": "Carysil NSE",
+  "movement": "Appointment",
+  "role_group": "CTO",
+  "sector": "Corporate",
+  "region": "India",
+  "date": "2026-09-03",
+  "headline": "Carysil NSE:CARYSIL Appoints Sumit Kumar as CTO",
+  "publisher": "Kalkine India",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSDl4SU9pOER3elZIVFFoZUd0cWxBZllfTk9uYldPUUtTejFzZjUzWnlNZlg4THEwSGlYSnEtRk1DX3hGalJpTEs5QnU1eGRWc0lUZlFGV2toR25TZUpYMm1aTHpqd2lCemJQYTVFUmlHU0dFSWwzbU9wajBEbEs2ODZXNFVBUUgzdjJtUTBuWV9hWHB2Snc0cG9qczJDUVQzUVlrZURyWQ?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
   "person": "Gaurav Jain",
   "role": "MD & CEO",
   "company": "Tata Realty and Tata Housing",
@@ -74382,22 +74560,6 @@
    "Hindusthan Samachar English",
    "grihik.com"
   ]
- },
- {
-  "person": "Sumit Kumar",
-  "role": "CTO",
-  "company": "Carysil NSE",
-  "movement": "Appointment",
-  "role_group": "CTO",
-  "sector": "Corporate",
-  "region": "India",
-  "date": "2026-09-03",
-  "headline": "Carysil NSE:CARYSIL Appoints Sumit Kumar as CTO",
-  "publisher": "Kalkine India",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSDl4SU9pOER3elZIVFFoZUd0cWxBZllfTk9uYldPUUtTejFzZjUzWnlNZlg4THEwSGlYSnEtRk1DX3hGalJpTEs5QnU1eGRWc0lUZlFGV2toR25TZUpYMm1aTHpqd2lCemJQYTVFUmlHU0dFSWwzbU9wajBEbEs2ODZXNFVBUUgzdjJtUTBuWV9hWHB2Snc0cG9qczJDUVQzUVlrZURyWQ?oc=5",
-  "moved_from": "",
-  "moved_from_source": "",
-  "also_reported_by": []
  },
  {
   "person": "Ashok Leyland MD Shenu Agarwal",
@@ -79272,22 +79434,6 @@
   "also_reported_by": []
  },
  {
-  "person": "Brian C. Smith",
-  "role": "President & CEO",
-  "company": "Hampton Roads Transit",
-  "movement": "Appointment",
-  "role_group": "CEO",
-  "sector": "Education",
-  "region": "Global",
-  "date": "2026-08-27",
-  "headline": "Hampton Roads Transit names Brian C. Smith as new President and CEO",
-  "publisher": "WAVY.com",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZFdqaERjUUdwQ1IwQWZFU1djbk5KM2NtVnZRUG9LQVNSc2ZiMlphd0xlV0RCOEx3UVlNUkZIUVl4NXJHbEtRX1NYM1kyVjhmQU92d0RmT3M5dkoya2swZFltdDJQalBDaHh4TkpMM0lnZE9HOEFHZXJyODdiSVlwRDNOdjdGOV9vd2d3VWFCUVZ3dGo0bjJET2J0dU9id9IBngFBVV95cUxPZFdqaERjUUdwQ1IwQWZFU1djbk5KM2NtVnZRUG9LQVNSc2ZiMlphd0xlV0RCOEx3UVlNUkZIUVl4NXJHbEtRX1NYM1kyVjhmQU92d0RmT3M5dkoya2swZFltdDJQalBDaHh4TkpMM0lnZE9HOEFHZXJyODdiSVlwRDNOdjdGOV9vd2d3VWFCUVZ3dGo0bjJET2J0dU9idw?oc=5",
-  "moved_from": "",
-  "moved_from_source": "",
-  "also_reported_by": []
- },
- {
   "person": "Sanjeev Kumar",
   "role": "CFO",
   "company": "HCG",
@@ -79299,6 +79445,22 @@
   "headline": "HCG appoints Sanjeev Kumar as CFO, re-appoints director",
   "publisher": "scanx.trade",
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaWtyVzJ2NERpQ2M4bFVPZWNKX3FHcXdWLWhoYnREZTAtNEIxZ3NYVVRVUHJZX0xaNW1FTDlOUE05VTNHUmlWZmNLeTIwM1pmNFB6MlNfRVhjZy1kbzRiTFU5ZFNTcGtOaDZaa1k0cWR4RkM1T3NRZFkybllXbkkwMTBaRDNORDRtUkVxVjVRcDFZR1pSOUlHdm8xR3ZoUTlkTFBkbkRBbk1ueXRidUw5dndkNA?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Brian C. Smith",
+  "role": "President & CEO",
+  "company": "Hampton Roads Transit",
+  "movement": "Appointment",
+  "role_group": "CEO",
+  "sector": "Education",
+  "region": "Global",
+  "date": "2026-08-27",
+  "headline": "Hampton Roads Transit names Brian C. Smith as new President and CEO",
+  "publisher": "WAVY.com",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZFdqaERjUUdwQ1IwQWZFU1djbk5KM2NtVnZRUG9LQVNSc2ZiMlphd0xlV0RCOEx3UVlNUkZIUVl4NXJHbEtRX1NYM1kyVjhmQU92d0RmT3M5dkoya2swZFltdDJQalBDaHh4TkpMM0lnZE9HOEFHZXJyODdiSVlwRDNOdjdGOV9vd2d3VWFCUVZ3dGo0bjJET2J0dU9id9IBngFBVV95cUxPZFdqaERjUUdwQ1IwQWZFU1djbk5KM2NtVnZRUG9LQVNSc2ZiMlphd0xlV0RCOEx3UVlNUkZIUVl4NXJHbEtRX1NYM1kyVjhmQU92d0RmT3M5dkoya2swZFltdDJQalBDaHh4TkpMM0lnZE9HOEFHZXJyODdiSVlwRDNOdjdGOV9vd2d3VWFCUVZ3dGo0bjJET2J0dU9idw?oc=5",
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": []
@@ -88763,22 +88925,6 @@
   ]
  },
  {
-  "person": "Kavita Panda",
-  "role": "Chief Partnerships Officer",
-  "company": "ASEAN Business Partners",
-  "movement": "Promotion",
-  "role_group": "Other C-suite",
-  "sector": "Corporate",
-  "region": "India",
-  "date": "2026-07-24",
-  "headline": "Kavita Panda elevated to Chief Partnerships Officer at ASEAN Business Partners",
-  "publisher": "Exchange4Media",
-  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZkhqZ3VocF91MkphUDJtSTB3TzVnbmtiS3hUaW81SjlKUzFBMjJpVG9NRFp5WTdSOWFFYk1JSTVZS3dwek02R3UyQ05Cak4xUVFzNkVEclpBTElNdHRVN3FCaFlwWTI4UkcwcWM3eE05bWdGT0xBZ0Y0VUdLWDB2UWsxZzNjZjZrX0d4Y2UwbEszV0NqRXl5b3Jnd2VQeklENFZzN2luTHN6MUNpS2lqSTdHRGJ2a3F0NlpnNUxXeWdCbTJLNjFncldKazlBQnJnMXhLMU1PSzdHQQ?oc=5",
-  "moved_from": "",
-  "moved_from_source": "",
-  "also_reported_by": []
- },
- {
   "person": "Subha Kumar",
   "role": "Independent Director",
   "company": "VST Tillers Tractors",
@@ -88790,6 +88936,22 @@
   "headline": "VST Tillers Tractors appoints Subha Kumar as independent director",
   "publisher": "Business Standard",
   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOelBaUTAtT0pFQlBYVWt3VHgxSVg1V1V4SkZTWjRHbUlpNFEtSzVUMVBKM1ZRMWh4cEhVZmlJeHQ1dWNtc0ZIdWtTdGdHUVFXQU1XQXdfaVUxejNsMGMySUhQcUN2aGd0NldULVQ3OEI5Q29YSXNIVzM0NjRiYUtwY3pvcllhVUxPV1JCU0NEUnNPeExzczg2eFJVVDIzYlR6TFQzUlkybHJQb0djUXVkYlBZV25pRzZhOHlzdWMtNlpJeUtxWmx5dktjZG94LUt3Z0RyajJxS0ZBUFRFYjF0R9IB5gFBVV95cUxORDJic1E1UG1qRTR6bXdFNkFCNEVlRFNTcnBOV0FwRUtjTkJIenRfcl9GWHRhWXNYTmt3OC03dTgwUHpFcnVIc2Itb1NkU0x1eWpJYzJacGU4VVVjT1RJVHpOV1c3NkFkb0Fzb2JjZXBxSWo0cXpTSnJiZWE0VFhfTlVBNEIxWjVCMTFnZ1lacHNocDhEVnFDTzNmb1lwXzFGNEl2R0oyQXNEM2RvbDZJbWU1elpPcUtFSDUwNkpTOUlQSV9yUzNjeUlKV3h4RkNhZ0Y3UjBVR2MwOWtScE5JR05ESy0tUQ?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Kavita Panda",
+  "role": "Chief Partnerships Officer",
+  "company": "ASEAN Business Partners",
+  "movement": "Promotion",
+  "role_group": "Other C-suite",
+  "sector": "Corporate",
+  "region": "India",
+  "date": "2026-07-24",
+  "headline": "Kavita Panda elevated to Chief Partnerships Officer at ASEAN Business Partners",
+  "publisher": "Exchange4Media",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZkhqZ3VocF91MkphUDJtSTB3TzVnbmtiS3hUaW81SjlKUzFBMjJpVG9NRFp5WTdSOWFFYk1JSTVZS3dwek02R3UyQ05Cak4xUVFzNkVEclpBTElNdHRVN3FCaFlwWTI4UkcwcWM3eE05bWdGT0xBZ0Y0VUdLWDB2UWsxZzNjZjZrX0d4Y2UwbEszV0NqRXl5b3Jnd2VQeklENFZzN2luTHN6MUNpS2lqSTdHRGJ2a3F0NlpnNUxXeWdCbTJLNjFncldKazlBQnJnMXhLMU1PSzdHQQ?oc=5",
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": []
@@ -93778,6 +93940,22 @@
   "also_reported_by": []
  },
  {
+  "person": "Subodh Kumar",
+  "role": "CFO",
+  "company": "Oswal Pumps",
+  "movement": "Resignation",
+  "role_group": "CFO",
+  "sector": "BFSI",
+  "region": "India",
+  "date": "2026-06-22",
+  "headline": "Oswal Pumps CFO Subodh Kumar resigns",
+  "publisher": "Business Standard",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTDJ2ZkxybXVza1ZIM0hiS01ySnpsSmZrbnNNUkQtSTBjRWtlci1SNTJvQXdxdmFvWHU4T0swWFNNYUFyVlJqU2U5a3BIT001YkJLNmpLWFQ2bzRpZ1JMMUF5d24tTGVuaWlIZml0OG1heEhZYm9OTE8zY1V3VlZvRnFHdmtINm9ZbGt0QUF5MG1lZkYyVjZQcThUU0UtSmZfOTM2SWpVYmNjeVloYkY0TUpvRlpXbVVYY3fSAb8BQVVfeXFMTzZheFRWb05HVjAzbmx5NHFYenRudHZxbGZuMFJfY0J3TEJWYjcwTEo1dkhESEdoa0pQWFBZTjFKRFhHNWdId0w1cTRVWTJhcGdsYXFHaTZCYnhkRFRFM0FUWHlnS0xocXNiRU0ta2xjdDNFU1pPRTh4Tmlpa2xKMi02aXJ1a2JXUnNCS25SMlNPZ1N6d2FpVUxNNEtRTDRKRzEzMHZqUTNfODNrTVd5bThGTXhMODVLTG5GdE14X1k?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
   "person": "Kunal Shah",
   "role": "CEO",
   "company": "Cred promoter",
@@ -93796,22 +93974,6 @@
    "Rediff",
    "MediaNama"
   ]
- },
- {
-  "person": "Subodh Kumar",
-  "role": "CFO",
-  "company": "Oswal Pumps",
-  "movement": "Resignation",
-  "role_group": "CFO",
-  "sector": "BFSI",
-  "region": "India",
-  "date": "2026-06-22",
-  "headline": "Oswal Pumps CFO Subodh Kumar resigns",
-  "publisher": "Business Standard",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTDJ2ZkxybXVza1ZIM0hiS01ySnpsSmZrbnNNUkQtSTBjRWtlci1SNTJvQXdxdmFvWHU4T0swWFNNYUFyVlJqU2U5a3BIT001YkJLNmpLWFQ2bzRpZ1JMMUF5d24tTGVuaWlIZml0OG1heEhZYm9OTE8zY1V3VlZvRnFHdmtINm9ZbGt0QUF5MG1lZkYyVjZQcThUU0UtSmZfOTM2SWpVYmNjeVloYkY0TUpvRlpXbVVYY3fSAb8BQVVfeXFMTzZheFRWb05HVjAzbmx5NHFYenRudHZxbGZuMFJfY0J3TEJWYjcwTEo1dkhESEdoa0pQWFBZTjFKRFhHNWdId0w1cTRVWTJhcGdsYXFHaTZCYnhkRFRFM0FUWHlnS0xocXNiRU0ta2xjdDNFU1pPRTh4Tmlpa2xKMi02aXJ1a2JXUnNCS25SMlNPZ1N6d2FpVUxNNEtRTDRKRzEzMHZqUTNfODNrTVd5bThGTXhMODVLTG5GdE14X1k?oc=5",
-  "moved_from": "",
-  "moved_from_source": "",
-  "also_reported_by": []
  },
  {
   "person": "Alastair Douglas",
@@ -126024,22 +126186,6 @@
   "also_reported_by": []
  },
  {
-  "person": "Rajeev Jain",
-  "role": "Vice Chairman",
-  "company": "Bajaj Finance",
-  "movement": "Promotion",
-  "role_group": "Chairman",
-  "sector": "BFSI",
-  "region": "India",
-  "date": "2025-03-21",
-  "headline": "Rajeev Jain Elevated to Vice Chairman Role at Bajaj Finance; Anup Kumar Saha Named New MD",
-  "publisher": "Banking Frontiers",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRkhQcTUwVXdHSDBTdW9jUWZ4V2tZNWRLMldUYjhZTjI3NFdQcE5LY2NkalJNeXN5ZTVTNHFwWFdWckxHbk9MNFBBeXM5LWhGVjJuOHJ1aFdqMW14WXhJOHJjeldGRVpFTVNuMEVFRlk2WFBfMVlQOTdhdDNUb245SFlzWlE4QzU3bkVCNGpvSXRsUWItRFpzUjVZb1o1MlEyd3ktMUs0TTNVYy1JazkwZ2VDZ01rMnNMZ2fSAcIBQVVfeXFMUDVCMjd4cXZxYll6LVNvdXhUZl9xblJIdXY3dHBaTFhzMHJQTkZKajVvS0NJVFV2NTJKTFBXZG5fcE8ybkVtVTNpODlNYjhodEVsaU02bmdobG1FOFBaeHgyRmJoYmwzNFU0YXFhRGVFOXlrUTh4d01BZm5STE95WEVSZFh1ZDk0cDhZY1AyRHo5TWRBMWxMZFcwa1B1ZlY0LW4xWmdTVGxxdktBbTVuQlc0dzhPTFZBc3g5UUsyOXZlZ3c?oc=5",
-  "moved_from": "",
-  "moved_from_source": "",
-  "also_reported_by": []
- },
- {
   "person": "Anup Kumar Saha",
   "role": "Whole-time Director",
   "company": "Kotak Mahindra Bank",
@@ -126054,14 +126200,15 @@
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": [
+   "Fortune India",
    "Moneycontrol.com",
    "TradingView",
-   "Fortune India",
    "BusinessLine",
    "outlookbusiness.com",
    "India News Network",
    "Business Standard",
    "ad-hoc-news.de",
+   "NewsBytes",
    "NDTV Profit",
    "Reuters",
    "economictimes.com",
@@ -126075,8 +126222,25 @@
    "InvestyWise",
    "BW People",
    "Business Upturn",
+   "PSU Connect",
    "Banking Frontiers"
   ]
+ },
+ {
+  "person": "Rajeev Jain",
+  "role": "Vice Chairman",
+  "company": "Bajaj Finance",
+  "movement": "Promotion",
+  "role_group": "Chairman",
+  "sector": "BFSI",
+  "region": "India",
+  "date": "2025-03-21",
+  "headline": "Rajeev Jain Elevated to Vice Chairman Role at Bajaj Finance; Anup Kumar Saha Named New MD",
+  "publisher": "Banking Frontiers",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRkhQcTUwVXdHSDBTdW9jUWZ4V2tZNWRLMldUYjhZTjI3NFdQcE5LY2NkalJNeXN5ZTVTNHFwWFdWckxHbk9MNFBBeXM5LWhGVjJuOHJ1aFdqMW14WXhJOHJjeldGRVpFTVNuMEVFRlk2WFBfMVlQOTdhdDNUb245SFlzWlE4QzU3bkVCNGpvSXRsUWItRFpzUjVZb1o1MlEyd3ktMUs0TTNVYy1JazkwZ2VDZ01rMnNMZ2fSAcIBQVVfeXFMUDVCMjd4cXZxYll6LVNvdXhUZl9xblJIdXY3dHBaTFhzMHJQTkZKajVvS0NJVFV2NTJKTFBXZG5fcE8ybkVtVTNpODlNYjhodEVsaU02bmdobG1FOFBaeHgyRmJoYmwzNFU0YXFhRGVFOXlrUTh4d01BZm5STE95WEVSZFh1ZDk0cDhZY1AyRHo5TWRBMWxMZFcwa1B1ZlY0LW4xWmdTVGxxdktBbTVuQlc0dzhPTFZBc3g5UUsyOXZlZ3c?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
  },
  {
   "person": "Anup Kumar Saha",
