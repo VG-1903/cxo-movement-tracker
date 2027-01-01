@@ -450,6 +450,38 @@
   "also_reported_by": []
  },
  {
+  "person": "Andrew Barton",
+  "role": "CFO",
+  "company": "interim",
+  "movement": "Appointment",
+  "role_group": "CFO",
+  "sector": "Pharma",
+  "region": "Global",
+  "date": "2026-12-31",
+  "headline": "Bark terminates Anya Hamill; Andrew Barton named interim CFO",
+  "publisher": "TradingView",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSXZ1Q3FHT0Y5Vm1oeHRhNlJLYmpRMVF1QkRZMnZCcTdOWEcwMnhOTGt2bjluc2VYdWpMYVg2WWNSLU5ZZ0MtbW9pN2JqQUlmNmczVUpqWXN6TnVHQ1p6RVlPUkVoT3hZbURZU05pUkw2dzFFZVFRZlloSnZ5Z0N0ZHgzQnpScVpIaDVtRk5nVElKYWJ6aEd0dUV5bUpkdXRGOWJ0RHEtTHdMS1QzVHUwaDRPcVdUemJLOXY1eVlB?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "SC Sharma",
+  "role": "Chairman",
+  "company": "Delimit panel",
+  "movement": "Appointment",
+  "role_group": "Chairman",
+  "sector": "Corporate",
+  "region": "India",
+  "date": "2026-12-31",
+  "headline": "SC Sharma takes charge as Delimit panel chairman",
+  "publisher": "The Hans India",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMDhQRDFwalY2eDlISFZNcWxtckVtSE1MYXV6NTJ6T3FaNThrMXJqWElSRENNWWpTWmgzaHFDMDBwQndCdDFTN0k2aENrY3FseGJ5cVhidmtPS1lMdzF4dG4xRUlWRHBUZWxHT2I2MDMteW5aNjhHUVp3Z2wxWTFpUVlnckVlZGx1ZEpUTHN4Z1dMVzMxSVdzRUQzaXZkalNQR0lhcVc5SEY4cGPSAbABQVVfeXFMTktpYUpVQUJvRy1HX3c4U3I0RlhTbWswSnRhbjFZV0pIaHpVWlFlcDdpQWM5cW92SWRDVzVTVzA2ek1rdjMzLXM4N1pkdHhaT0xaaG5iaU9OUWpoOTNCaEdFWHNzbFZ3YnRpcFJvQmp2NC1kMXlNaU53M3F1U0NKY2tEbUl1Q2FpNXhHbWRwX1RLYUgyNmhMbVZiSjdOekZueDVrRE44dDhzTTZxU3p4TW0?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
   "person": "Donald Morrish",
   "role": "CEO",
   "company": "St. John's Episcopal Hospital",
@@ -41278,7 +41310,8 @@
    "IMPACT Magazine",
    "BW Businessworld",
    "Telangana Today",
-   "Free Press Journal"
+   "Free Press Journal",
+   "People Matters - HR News"
   ]
  },
  {
