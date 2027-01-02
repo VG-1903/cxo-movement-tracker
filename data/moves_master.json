@@ -1,5 +1,37 @@
 [
  {
+  "person": "Interim Assistant",
+  "role": "CFO",
+  "company": "ES Sunlogy",
+  "movement": "Appointment",
+  "role_group": "CFO",
+  "sector": "BFSI",
+  "region": "Global",
+  "date": "2027-01-02",
+  "headline": "ES Sunlogy Appoints Interim Assistant CFO Following Retirement Of Current Finance Head",
+  "publisher": "BusinessToday Malaysia",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOd1JRbW9OMl9zOVBrQTNlSlNDaUMxVUgzWG5iaEwtSE1icUJLQk54cEo1X0VmUUpPRFViQnBrTm5EOEZ0emhKSl9UaGhZU1ZBNldsNzc1enpPVHdhTG9UVjRXbXVxNTBWUU04TWtza3RmdGlvWHZlRmMwRHJoNE1XNTdoQWRlbTAxbE1hTzN0OGFibUdqM05semN2VXlxMmw5TDFJTmxzWkFtcmVOMWV0Z0wzeEo3UllQbi15YmVTeTRyZDVBaDc5Z1VVRQ?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
+  "person": "Bhavika Manchanda",
+  "role": "Head",
+  "company": "KFC India",
+  "movement": "Appointment",
+  "role_group": "Business Heads",
+  "sector": "Corporate",
+  "region": "India",
+  "date": "2027-01-02",
+  "headline": "Bhavika Manchanda joins KFC India as Head of Media Marketing",
+  "publisher": "Exchange4Media",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS0pCTGZiaHhibHhuLUdZOGc5MW1sN2Q5MXEtekhjdGRkUm5xdjV0c0FMRjFkZXR5QTlZX1F1OU1Fd0RzV1h1NjNzNVQ3bXU3eDM4anR2RzZiQ1VJaV9jVE9RWVpXdFJ1eFJaU1RtRUNFa1Znc2VTbGpoRzBraVg3TERtakxTcEo1U1lPNERYVE1xcFV4Rkk5MTNrNXNXMEl4emRXczR0eDllTGRkekZmS3VmcURldTBzZURYR0pZM3lnZw?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
   "person": "Michael Dehn",
   "role": "CEO",
   "company": "Total Metals",
@@ -62,25 +94,6 @@
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": []
- },
- {
-  "person": "Virendra Malik",
-  "role": "CFO",
-  "company": "NTPC",
-  "movement": "Appointment",
-  "role_group": "CFO",
-  "sector": "Corporate",
-  "region": "India",
-  "date": "2027-01-01",
-  "headline": "NTPC names Virendra Malik CFO from January 2027",
-  "publisher": "NewsIP",
-  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE96X1dzSzk2YnVpWmVNWGZXdU0zdVpZYXp1NUtPaTV0Nm1WRDE1Y2d6aFdNTlhyTDE4ZnItZjZSOUxnRlViYVRJLXZYT1VmUGRwSTIzdmVjcjNacGZMRFplUHdRZ2VfaFAtZnQwQUtrdnNSNTJSbDRJWg?oc=5",
-  "moved_from": "",
-  "moved_from_source": "",
-  "also_reported_by": [
-   "Rediff MoneyWiz",
-   "Indian PSU"
-  ]
  },
  {
   "person": "TK Sridhar",
@@ -214,6 +227,22 @@
    "Newswire",
    "Outlook India"
   ]
+ },
+ {
+  "person": "Chinthaka Edirimanne",
+  "role": "CEO",
+  "company": "Acting SLC",
+  "movement": "Appointment",
+  "role_group": "CEO",
+  "sector": "Education",
+  "region": "Global",
+  "date": "2027-01-01",
+  "headline": "Chinthaka Edirimanne appointed Acting SLC CEO",
+  "publisher": "The Morning",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBET2dtTF9JYkVBNUNYOEhJcjBPZUkxSm9IS0hNOEtSTEk1X1ZxelhRZ2VrZngwbTVyZWxGN2YwTU84aUtFMTdsRmNrUXljMnQ2Q0tMeTE4Wjlsdld3S1pWSFdyblZhQQ?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
  },
  {
   "person": "Dr. Hemnath Joshi",
@@ -926,6 +955,28 @@
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": []
+ },
+ {
+  "person": "Virendra Malik",
+  "role": "CFO",
+  "company": "NTPC",
+  "movement": "Appointment",
+  "role_group": "CFO",
+  "sector": "Corporate",
+  "region": "India",
+  "date": "2026-12-31",
+  "headline": "NTPC names Virendra Malik CFO from January 2027",
+  "publisher": "NewsIP",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE96X1dzSzk2YnVpWmVNWGZXdU0zdVpZYXp1NUtPaTV0Nm1WRDE1Y2d6aFdNTlhyTDE4ZnItZjZSOUxnRlViYVRJLXZYT1VmUGRwSTIzdmVjcjNacGZMRFplUHdRZ2VfaFAtZnQwQUtrdnNSNTJSbDRJWg?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": [
+   "Rediff MoneyWiz",
+   "Indian PSU",
+   "scanx.trade",
+   "PSU Connect",
+   "cfo.economictimes.indiatimes.com"
+  ]
  },
  {
   "person": "Fouad Hamad Al-Dawood",
@@ -10893,7 +10944,8 @@
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": [
-   "Exchange4Media"
+   "Exchange4Media",
+   "MediaNews4U"
   ]
  },
  {
@@ -88746,6 +88798,22 @@
   "also_reported_by": []
  },
  {
+  "person": "Paresh Rasiklal Ranpara",
+  "role": "Director",
+  "company": "NHPC",
+  "movement": "Appointment",
+  "role_group": "Board & Directors",
+  "sector": "Corporate",
+  "region": "India",
+  "date": "2026-07-30",
+  "headline": "NHPC Appoints Paresh Rasiklal Ranpara as Director (Personnel)",
+  "publisher": "Elets eGov",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWUN3SXdvYjlDckdUdHpHbE5CZndUUzNzejExakVtTVhvelFZRUpfUnNVMENzbklZbmtGOHM4ZEo3NWdueGtfekZRUVpuVm5RQ19GdDVhOWgyekVWSlFhSDV0RUVkMm90UWtwWWV2Njg2ejhBeDI5T0tocndRVllzTWdPQzc4NW9sTUh2MVFDMzRzUmlwT29iRVVuWWc0dw?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
   "person": "Vikas Gupta",
   "role": "MD & CEO",
   "company": "ChrysCapital acquires Novartis India",
@@ -89175,6 +89243,22 @@
   ]
  },
  {
+  "person": "Paresh Rasiklal Ranpara",
+  "role": "Director",
+  "company": "Leadership updates",
+  "movement": "Appointment",
+  "role_group": "Board & Directors",
+  "sector": "Corporate",
+  "region": "Global",
+  "date": "2026-07-27",
+  "headline": "Leadership updates: NHPC Appoints Paresh Rasiklal Ranpara as Director (Personnel) for Five-Year Term",
+  "publisher": "Indianmasterminds",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORjZfcERiMEo5dGVLNFFucmtGV3dOZUQ5OHpGYjZJLUI1aDZMaDgwQ0dvakZ3VDQ2Xy1scHNRVEJHaExrUjRrWWJUQk91eXR2bHV6SU5HMktXYjZ0V1pDSV9uY1ozVDQyeXhKM3FYU3AtLVVJVlhDQWxsemxOamF0ZWFUbXM5NXRRalI0cEFCSEsxbUdKcVRfZG4xWC16dkxZ?oc=5",
+  "moved_from": "",
+  "moved_from_source": "",
+  "also_reported_by": []
+ },
+ {
   "person": "Professor Helen Wilson",
   "role": "Director",
   "company": "Isaac Newton Institute",
@@ -89250,22 +89334,6 @@
   "headline": "Abdelkader Babakodo appointed managing director of Airtel Congo",
   "publisher": "Capmad",
   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVWZLMExBbzNMV3Q0QnZBMmJxYlFJdmhadEh4TWMxSXNlODVXNlRhMFpUWVdKajVRdVM0cEhzR0xYQjVCUWFWcXRqWWpWR2FJMllRMzJQaFExOEpLM21WaHhORWI4OUhLRmtMZC1kdTNwOFB4YkhMMHQ2VWFIWDB0amZiOEN1azFtd0d1Nzd1S1RFUzNfYkE?oc=5",
-  "moved_from": "",
-  "moved_from_source": "",
-  "also_reported_by": []
- },
- {
-  "person": "Paresh Rasiklal Ranpara",
-  "role": "Director",
-  "company": "Leadership updates",
-  "movement": "Appointment",
-  "role_group": "Board & Directors",
-  "sector": "Corporate",
-  "region": "Global",
-  "date": "2026-07-27",
-  "headline": "Leadership updates: NHPC Appoints Paresh Rasiklal Ranpara as Director (Personnel) for Five-Year Term",
-  "publisher": "Indianmasterminds",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORjZfcERiMEo5dGVLNFFucmtGV3dOZUQ5OHpGYjZJLUI1aDZMaDgwQ0dvakZ3VDQ2Xy1scHNRVEJHaExrUjRrWWJUQk91eXR2bHV6SU5HMktXYjZ0V1pDSV9uY1ozVDQyeXhKM3FYU3AtLVVJVlhDQWxsemxOamF0ZWFUbXM5NXRRalI0cEFCSEsxbUdKcVRfZG4xWC16dkxZ?oc=5",
   "moved_from": "",
   "moved_from_source": "",
   "also_reported_by": []
